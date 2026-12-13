@@ -1,0 +1,69 @@
+{
+  "generatedAt": "2026-12-13 17:01:48",
+  "sourceFile": "arena_sync",
+  "dataDate": {
+    "asof": "2026-12-11 (週五收盤，週一 12/14 開盤展望)",
+    "marketClose": 36814.39,
+    "marketChg": -2065.73
+  },
+  "staleThresholdDays": 2,
+  "models": [
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "icon": "♊",
+      "status": "active",
+      "lastUpdate": "2026-12-13",
+      "targetDate": "2026-12-14"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "icon": "🟠",
+      "status": "active",
+      "lastUpdate": "2026-12-12",
+      "targetDate": "2026-12-14"
+    },
+    {
+      "id": "muse",
+      "name": "Muse",
+      "icon": "🎨",
+      "status": "active",
+      "lastUpdate": "2026-12-10",
+      "targetDate": "2026-12-10"
+    },
+    {
+      "id": "gpt",
+      "name": "GPT",
+      "icon": "🟢",
+      "status": "active",
+      "lastUpdate": "2026-12-13",
+      "targetDate": "2026-12-14"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "icon": "⚫",
+      "status": "active",
+      "lastUpdate": "2026-12-12",
+      "targetDate": "2026-12-14"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "icon": "🔵",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "targetDate": null
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "icon": "🟣",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "targetDate": null
+    }
+  ],
+  "alert": "以下模型資料落後超過 2 天：Muse（2026-12-10，落後 3 天）"
+}
