@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 17:11:54",
+  "generatedAt": "2026-12-13 18:20:01",
   "sourceFile": "arena_sync",
   "dataDate": {
     "asof": "2026-12-11 (週五收盤，週一 12/14 開盤展望)",
@@ -29,8 +29,8 @@
       "name": "Muse",
       "icon": "🎨",
       "status": "active",
-      "lastUpdate": "2026-12-10",
-      "targetDate": "2026-12-10"
+      "lastUpdate": "2026-12-13",
+      "targetDate": "2026-12-14"
     },
     {
       "id": "gpt",
@@ -65,5 +65,5 @@
       "targetDate": null
     }
   ],
-  "alert": "以下模型資料落後超過 2 天：Muse（2026-12-10，落後 3 天）"
+  "alert": null
 }
