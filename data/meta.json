@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 18:25:02",
+  "generatedAt": "2026-12-14 07:05:10",
   "sourceFile": "arena_sync",
   "dataDate": {
     "asof": "2026-12-11 (週五收盤，週一 12/14 開盤展望)",
@@ -13,7 +13,7 @@
       "name": "Gemini",
       "icon": "♊",
       "status": "active",
-      "lastUpdate": "2026-12-13",
+      "lastUpdate": "2026-12-14",
       "targetDate": "2026-12-14"
     },
     {
@@ -21,7 +21,7 @@
       "name": "Claude",
       "icon": "🟠",
       "status": "active",
-      "lastUpdate": "2026-12-12",
+      "lastUpdate": "2026-12-14",
       "targetDate": "2026-12-14"
     },
     {
@@ -37,7 +37,7 @@
       "name": "GPT",
       "icon": "🟢",
       "status": "active",
-      "lastUpdate": "2026-12-13",
+      "lastUpdate": "2026-12-14",
       "targetDate": "2026-12-14"
     },
     {
@@ -45,7 +45,7 @@
       "name": "Grok",
       "icon": "⚫",
       "status": "active",
-      "lastUpdate": "2026-12-12",
+      "lastUpdate": "2026-12-14",
       "targetDate": "2026-12-14"
     },
     {
