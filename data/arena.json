@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-11 (週五收盤，週一 12/14 開盤展望)",
-  "marketClose": 36814.39,
-  "marketChg": -2065.73,
+  "asof": "2026-12-14 (週一收盤，週二 12/15 開盤展望)",
+  "marketClose": 37028.17,
+  "marketChg": 213.78,
   "models": [
     {
       "id": "gemini",
@@ -9,51 +9,51 @@
       "icon": "♊",
       "color": "#1d4ed8",
       "status": "active",
-      "lastUpdate": "2026-12-14",
+      "lastUpdate": "2026-12-15",
       "mktForecast": {
-        "targetDate": "2026-12-14",
-        "dayPts": 631,
-        "nextPts": 220,
-        "weekPts": 850,
-        "monthPts": 1450,
-        "note": "12/11 週五加權重挫 -2,065.73 點收 36,814.39 點（20MA 負乖離 -6.62%、官銀護盤 +189.2 億）；週五夜盤台指均值大漲 +683.4 點、費半強彈 +4.24%、台積 ADR 330.97（Excel 原表 +608 點），AI 五因子預估今日強彈 +631 點（中樞 37,445 點），個股庫最新為 12/11 收盤。"
+        "targetDate": "2026-12-15",
+        "dayPts": -332,
+        "nextPts": 140,
+        "weekPts": 250,
+        "monthPts": 980,
+        "note": "12/14 週一反彈 +213.78 點收 37,028.17 點（AI 預判 +631 點命中方向，VIX 降至 40.1）。惟夜盤均值 -347.8 點、費半 -3.07%、台積 ADR 323.2（Excel 原表 -934 點），AI 五因子預估今日回測 -332 點（中樞 36,696 點），個股庫最新為 12/11，精選長榮、中鼎、儒鴻。"
       },
       "top3Today": [
         {
           "rank": 1,
           "code": "2603",
           "name": "長榮",
-          "entry": "246.0～251.0",
+          "entry": "245.0～250.0",
           "target": "276.0",
           "stop": "237.0",
           "horizonTag": "🏦 適合長期(月/20日)",
-          "reason": "12/11 收 251.50 元穩站季線 238.40 之上，三策略共振＋吸籌弱換強、外資連買 10 日、融資僅 1.49%。"
+          "reason": "12/11 個股庫收 251.50 元穩站季線 238.40，三策略共振＋吸籌弱換強、外資連買 10 日、融資僅 1.49%。"
         },
         {
           "rank": 2,
           "code": "9933",
           "name": "中鼎",
-          "entry": "55.8～57.2",
+          "entry": "55.5～57.0",
           "target": "63.5",
           "stop": "52.8",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "12/11 回測 57.40 元（季線 41.78）呈吸籌＋弱換強、雙策略共振、外資連買 10 日、PE 8.0 合理價且融資 2.67%。"
+          "reason": "12/11 個股庫收 57.40 元遠高於季線 41.78，吸籌＋弱換強、雙策略共振、外資連買 10 日、PE 8.0 合理價且融資 2.67%。"
         },
         {
           "rank": 3,
           "code": "1476",
           "name": "儒鴻",
-          "entry": "385.0～393.0",
+          "entry": "384.0～392.0",
           "target": "430.0",
           "stop": "368.0",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "12/11 大盤重挫仍逆勢收紅 +1.29% 至 394.00 元（季線 309.70），吸籌＋弱換強、便宜價且融資僅 1.60%。"
+          "reason": "12/11 個股庫逆勢收紅 +1.29% 至 394.00 元（季線 309.70），吸籌＋弱換強、便宜價且融資僅 1.60%。"
         }
       ],
       "mktStats": {
-        "hitRateDay": 66.7,
-        "maeDay": 1008.3,
-        "hitRateWeek": 40.0,
+        "hitRateDay": 68.4,
+        "maeDay": 977.2,
+        "hitRateWeek": 36.4,
         "hitRateMonth": 75.0
       },
       "mktHistory": [
@@ -244,7 +244,7 @@
           "predNext": -150.0,
           "actualNext": 90.5,
           "predWeek": 180.0,
-          "actualWeek": null,
+          "actualWeek": -1858.1,
           "predMonth": 850.0,
           "actualMonth": null,
           "hitDay": false
@@ -270,6 +270,18 @@
           "predWeek": -450.0,
           "actualWeek": null,
           "predMonth": 650.0,
+          "actualMonth": null,
+          "hitDay": true
+        },
+        {
+          "date": "2026-12-11 ➔ 12/14",
+          "predDay": 631.0,
+          "actualDay": 213.8,
+          "predNext": 220.0,
+          "actualNext": 213.8,
+          "predWeek": 850.0,
+          "actualWeek": null,
+          "predMonth": 1450.0,
           "actualMonth": null,
           "hitDay": true
         }
@@ -1399,14 +1411,14 @@
       "icon": "🟠",
       "color": "#c2410c",
       "status": "active",
-      "lastUpdate": "2026-12-14",
+      "lastUpdate": "2026-12-15",
       "mktForecast": {
-        "targetDate": "2026-12-14",
-        "dayPts": 125,
-        "nextPts": 125,
-        "weekPts": 734,
-        "monthPts": 2327,
-        "note": "資料日 2026-12-11 收 36,814；內部大盤資料庫模型：次日上漲機率 53%（中性），5日 65%（中性）、20日 94%（偏多）。近60日方向命中 70%，信心不足時僅供參考。"
+        "targetDate": "2026-12-15",
+        "dayPts": -19,
+        "nextPts": -19,
+        "weekPts": 66,
+        "monthPts": 2400,
+        "note": "資料日 2026-12-14 收 37,028；內部大盤資料庫模型：次日上漲機率 52%（中性），5日 65%（偏多）、20日 90%（偏多）。近60日方向命中 70%，信心不足時僅供參考。"
       },
       "top3Today": [
         {
@@ -1441,8 +1453,8 @@
         }
       ],
       "mktStats": {
-        "hitRateDay": 53.3,
-        "maeDay": 1194.5,
+        "hitRateDay": 56.2,
+        "maeDay": 1125.4,
         "hitRateWeek": 42.9,
         "hitRateMonth": 0.0
       },
@@ -1626,6 +1638,18 @@
           "predMonth": 1479.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-11 ➔ 12/14",
+          "predDay": 125.0,
+          "actualDay": 213.8,
+          "predNext": 125.0,
+          "actualNext": 213.8,
+          "predWeek": 734.0,
+          "actualWeek": null,
+          "predMonth": 2327.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
@@ -2219,10 +2243,10 @@
         }
       ],
       "mktStats": {
-        "hitRateDay": 68.8,
-        "maeDay": 1009.2,
-        "hitRateWeek": 61.5,
-        "hitRateMonth": 0.0
+        "hitRateDay": 70.6,
+        "maeDay": 984.3,
+        "hitRateWeek": 64.3,
+        "hitRateMonth": 50.0
       },
       "mktHistory": [
         {
@@ -2246,7 +2270,7 @@
           "predWeek": -700.0,
           "actualWeek": -4228.2,
           "predMonth": -300.0,
-          "actualMonth": null,
+          "actualMonth": -4011.9,
           "hitDay": true
         },
         {
@@ -2388,7 +2412,7 @@
           "predNext": -600.0,
           "actualNext": 90.5,
           "predWeek": -800.0,
-          "actualWeek": null,
+          "actualWeek": -1858.1,
           "predMonth": -300.0,
           "actualMonth": null,
           "hitDay": false
@@ -2414,6 +2438,18 @@
           "predWeek": 800.0,
           "actualWeek": null,
           "predMonth": 500.0,
+          "actualMonth": null,
+          "hitDay": true
+        },
+        {
+          "date": "2026-12-11 ➔ 12/14",
+          "predDay": 800.0,
+          "actualDay": 213.8,
+          "predNext": 800.0,
+          "actualNext": 213.8,
+          "predWeek": 1000.0,
+          "actualWeek": null,
+          "predMonth": 600.0,
           "actualMonth": null,
           "hitDay": true
         }
@@ -3045,8 +3081,8 @@
         }
       ],
       "mktStats": {
-        "hitRateDay": 60.0,
-        "maeDay": 1255.3,
+        "hitRateDay": 63.6,
+        "maeDay": 1159.9,
         "hitRateWeek": 10.0,
         "hitRateMonth": 100.0
       },
@@ -3170,6 +3206,18 @@
           "predMonth": -650.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-11 ➔ 12/14",
+          "predDay": 420.0,
+          "actualDay": 213.8,
+          "predNext": -190.0,
+          "actualNext": 213.8,
+          "predWeek": -540.0,
+          "actualWeek": null,
+          "predMonth": -1050.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
@@ -3541,51 +3589,51 @@
       "icon": "⚫",
       "color": "#334155",
       "status": "active",
-      "lastUpdate": "2026-12-14",
+      "lastUpdate": "2026-12-15",
       "mktForecast": {
-        "targetDate": "2026-12-14",
-        "dayPts": -12,
-        "nextPts": -12,
-        "weekPts": -8,
+        "targetDate": "2026-12-15",
+        "dayPts": 3,
+        "nextPts": 3,
+        "weekPts": -4,
         "monthPts": 10,
-        "note": "12/11加權收36814.39、跌2066點、上漲家數比4.6%，VIX 42.69。前次預-28、實際大跌，方向同為空但點數往0收。個股檔比大盤舊，頁首用大盤最新收盤，個股報價日寫明，不追跳空。"
+        "note": "12/14加權收37028.17、漲213.78點。前次(12/14)預-12、實際+213.8，日方向錯，不沿用負向，點數往0收為小正。週線：12/08那筆actualWeek已出(-1858.1)，預-8方向對但誤差大，週線點數縮小為-4。月線actualMonth未出，維持+10不因單日改。個股報價日12/11，頁首用大盤最新收盤。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "1216",
-          "name": "統一",
-          "entry": "76.5～77.5",
-          "target": "80.0",
-          "stop": "75.0",
+          "code": "2382",
+          "name": "廣達",
+          "entry": "259.5～262.5",
+          "target": "270",
+          "stop": "255",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "報價日12/10收78.7、低77.2、乖離約1.5%，投信買超、外資買超。距20日均線內，12/11個股未入庫，跳空不追。"
+          "reason": "報價日12/11收261.5、低259.5，20日乖離-2.54%在3%內；投信買超1222張、外資買超88張，非外資大賣。低接259.5～262.5，跳空越過區間不追。"
         },
         {
           "rank": 2,
-          "code": "3260",
-          "name": "威剛",
-          "entry": "268～272",
-          "target": "288",
-          "stop": "262",
+          "code": "6472",
+          "name": "保瑞",
+          "entry": "304～307",
+          "target": "320",
+          "stop": "298",
           "horizonTag": "🏦 適合長期(月/20日)",
-          "reason": "報價日12/10收276，混和合理價高於市價，投信連買。不沿用舊跳空區間，報價日寫明。"
+          "reason": "報價日12/11收307.5、低306，混和合理價323.17高於市價，投信買超152張非賣超，20日乖離+1.62%。低接304～307，跳空不追。"
         },
         {
           "rank": 3,
-          "code": "3045",
-          "name": "台灣大",
-          "entry": "125.5～126.5",
-          "target": "130",
-          "stop": "123.5",
+          "code": "2474",
+          "name": "可成",
+          "entry": "198.5～201",
+          "target": "206",
+          "stop": "195",
           "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
-          "reason": "報價日12/10收126.5，外資投信皆買。隔日只接區間，跳空不追。"
+          "reason": "報價日12/11收200.5、低198.5、20日乖離+1.03%，外資買超263張、投信買超232張，一個月σ 2.15波動較低。隔日只接198.5～201，跳空不追。"
         }
       ],
       "mktStats": {
-        "hitRateDay": 41.2,
-        "maeDay": 1213.3,
-        "hitRateWeek": 28.6,
+        "hitRateDay": 38.9,
+        "maeDay": 1158.5,
+        "hitRateWeek": 33.3,
         "hitRateMonth": 0.0
       },
       "mktHistory": [
@@ -3764,7 +3812,7 @@
           "predNext": -3.0,
           "actualNext": 90.5,
           "predWeek": -8.0,
-          "actualWeek": null,
+          "actualWeek": -1858.1,
           "predMonth": 40.0,
           "actualMonth": null,
           "hitDay": false
@@ -3788,6 +3836,18 @@
           "predNext": 1.0,
           "actualNext": -2065.7,
           "predWeek": 5.0,
+          "actualWeek": null,
+          "predMonth": 10.0,
+          "actualMonth": null,
+          "hitDay": false
+        },
+        {
+          "date": "2026-12-11 ➔ 12/14",
+          "predDay": -12.0,
+          "actualDay": 213.8,
+          "predNext": -12.0,
+          "actualNext": 213.8,
+          "predWeek": -8.0,
           "actualWeek": null,
           "predMonth": 10.0,
           "actualMonth": null,
