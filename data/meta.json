@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18 07:30:13",
+  "generatedAt": "2026-12-19 07:05:12",
   "sourceFile": "arena_sync",
   "dataDate": {
-    "asof": "2026-12-17 (週四收盤，週五 12/18 開盤展望)",
-    "marketClose": 38267.23,
-    "marketChg": 1400.71
+    "asof": "2026-12-18 (週五收盤，週一 12/21 開盤展望)",
+    "marketClose": 38437.38,
+    "marketChg": 170.15
   },
   "staleThresholdDays": 2,
   "models": [
@@ -13,8 +13,8 @@
       "name": "Gemini",
       "icon": "♊",
       "status": "active",
-      "lastUpdate": "2026-12-18",
-      "targetDate": "2026-12-18"
+      "lastUpdate": "2026-12-19",
+      "targetDate": "2026-12-21"
     },
     {
       "id": "claude",
@@ -29,24 +29,24 @@
       "name": "Muse",
       "icon": "🎨",
       "status": "active",
-      "lastUpdate": "2026-12-17",
-      "targetDate": "2026-12-17"
+      "lastUpdate": "2026-12-19",
+      "targetDate": "2026-12-21"
     },
     {
       "id": "gpt",
       "name": "GPT",
       "icon": "🟢",
       "status": "active",
-      "lastUpdate": "2026-12-18",
-      "targetDate": "2026-12-18"
+      "lastUpdate": "2026-12-19",
+      "targetDate": "2026-12-21"
     },
     {
       "id": "grok",
       "name": "Grok",
       "icon": "⚫",
       "status": "active",
-      "lastUpdate": "2026-12-18",
-      "targetDate": "2026-12-18"
+      "lastUpdate": "2026-12-19",
+      "targetDate": "2026-12-21"
     },
     {
       "id": "deepseek",
