@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19 07:30:10",
+  "generatedAt": "2026-12-19 18:02:42",
   "sourceFile": "arena_sync",
   "dataDate": {
     "asof": "2026-12-18 (週五收盤，週一 12/21 開盤展望)",
@@ -21,8 +21,8 @@
       "name": "Claude",
       "icon": "🟠",
       "status": "active",
-      "lastUpdate": "2026-12-18",
-      "targetDate": "2026-12-18"
+      "lastUpdate": "2026-12-19",
+      "targetDate": "2026-12-21"
     },
     {
       "id": "muse",
