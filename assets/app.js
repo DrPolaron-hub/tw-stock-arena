@@ -19,7 +19,7 @@
     const bar = $('alertBar');
     if (!bar) return;
     if (!META || !META.alert) { bar.innerHTML = ''; return; }
-    bar.innerHTML = '<div class="card" style="border:2px solid #dc2626"><b>⚠ ' + esc(META.alert) + '</b></div>';
+    bar.innerHTML = '<div class="card alert-card"><b>⚠ ' + esc(META.alert) + '</b></div>';
   }
   function updateHdrMeta(){ const c=(DATA.marketChg!=null&&!isNaN(DATA.marketChg))?'（'+pts(DATA.marketChg,2)+'）':''; const cl=(DATA.marketClose!=null&&!isNaN(DATA.marketClose))?fmt(DATA.marketClose,2)+' 點':'—'; const ns=(DATA.models||[]).map(m=>esc(m.name)).join('・'); $('hdrMeta').innerHTML='大盤基準：'+esc(DATA.asof||'—')+' 收盤 '+cl+c+' ｜ 涵蓋模型：'+ns; }
 
@@ -30,9 +30,25 @@
   let modelStockPick = '';
   let modelHorizon = 'all';
 
+  const THEME_KEY = 'tw_stock_arena_theme';
+  function applyTheme(theme, persist) {
+    const next = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    const btn = $('btnTheme');
+    if (btn) btn.textContent = next === 'dark' ? '☀️ 切換淺色模式' : '🌙 切換深色模式';
+    if (persist) {
+      try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    }
+  }
+  let initTheme = 'dark';
+  try {
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    if (savedTheme === 'light' || savedTheme === 'dark') initTheme = savedTheme;
+  } catch (e) {}
+  applyTheme(initTheme, false);
   $('btnTheme').onclick = () => {
     const cur = document.documentElement.getAttribute('data-theme');
-    document.documentElement.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
+    applyTheme(cur === 'dark' ? 'light' : 'dark', true);
   };
   $('btnFont').onclick = () => document.documentElement.classList.toggle('font-lg');
   $('btnOpenImport').onclick = () => $('importModal').classList.add('open');
