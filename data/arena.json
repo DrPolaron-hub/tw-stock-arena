@@ -5490,6 +5490,45 @@
       "mktStats": null,
       "mktHistory": [],
       "stockHistory": []
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "icon": "🔶",
+      "color": "#ea580c",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "mktForecast": null,
+      "top3Today": [],
+      "mktStats": null,
+      "mktHistory": [],
+      "stockHistory": []
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "icon": "🌙",
+      "color": "#0891b2",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "mktForecast": null,
+      "top3Today": [],
+      "mktStats": null,
+      "mktHistory": [],
+      "stockHistory": []
+    },
+    {
+      "id": "glm",
+      "name": "GLM",
+      "icon": "💎",
+      "color": "#059669",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "mktForecast": null,
+      "top3Today": [],
+      "mktStats": null,
+      "mktHistory": [],
+      "stockHistory": []
     }
   ]
 }
