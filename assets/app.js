@@ -98,7 +98,7 @@
 
   function renderNav() {
     const tabs = [
-      {id: 'overview', label: '🏆 7大模型總覽 ＆ 排行榜', active: true},
+      {id: 'overview', label: `🏆 ${DATA.models.length}大模型總覽 ＆ 排行榜`, active: true},
       {id: 'diagnosis', label: '🔍 個股短中長期診斷（當沖／隔日沖／週／月）', active: true},
       ...DATA.models.map(m => ({id: m.id, label: `${m.icon} ${m.name}`, status: m.status}))
     ];
@@ -132,7 +132,7 @@
       <div class="kpi-grid">
         <div class="kpi-box">
           <div class="kpi-lbl">已上線參與競技模型</div>
-          <div class="kpi-val">${activeModels.length} / 7 位</div>
+          <div class="kpi-val">${activeModels.length} / ${DATA.models.length} 位</div>
           <div class="kpi-sub">待匯入模型可點右上角「匯入 JSON」立即上榜</div>
         </div>
         <div class="kpi-box">
@@ -153,7 +153,7 @@
       </div>
 
       <div class="card">
-        <h2>一、7 大模型實戰綜合排行榜（大盤準度 × 個股四週期報酬）</h2>
+        <h2>一、${DATA.models.length} 大模型實戰綜合排行榜（大盤準度 × 個股四週期報酬）</h2>
         <div class="table-wrap">
           <table>
             <thead>
@@ -199,7 +199,7 @@
       </div>
 
       <div class="card">
-        <h2>二、7 大模型大盤四週期最新預測對照（當日／隔日／週 5日／月 20日）</h2>
+        <h2>二、${DATA.models.length} 大模型大盤四週期最新預測對照（當日／隔日／週 5日／月 20日）</h2>
         <div class="table-wrap">
           <table>
             <thead>
