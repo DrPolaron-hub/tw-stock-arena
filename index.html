@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>7 大 AI 模型台股預測競技 ＆ 個股短中長期診斷看板</title>
+<title>AI 多模型台股預測競技 ＆ 個股短中長期診斷看板</title>
 <!-- [Muse Code] 競技看板重寫第一階段：模板＋外連資源，資料改由 data/*.json 載入 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,8 +20,8 @@ try {
 <div class="wrap">
   <header class="top">
     <div class="title-box">
-      <h1>🏆 7 大 AI 模型台股預測競技 ＆ 個股短中長期診斷看板</h1>
-      <p id="hdrMeta">大盤基準：2026-11-13 收盤 43,675.12 點（+583.25 點）｜ 涵蓋模型：Gemini・Claude・Muse・GPT・Grok・DeepSeek・Qwen</p>
+      <h1>🏆 AI 多模型台股預測競技 ＆ 個股短中長期診斷看板</h1>
+      <p id="hdrMeta">大盤基準：2026-11-13 收盤 43,675.12 點（+583.25 點）｜ 涵蓋模型：Gemini・Claude・Muse・GPT・Grok・DeepSeek・Qwen・Mistral・Kimi・GLM</p>
     </div>
     <div class="tools">
       <button class="btn primary" id="btnOpenImport">📥 貼上 / 匯入模型 JSON</button>
@@ -42,7 +42,7 @@ try {
   <div class="modal">
     <h3 style="margin-top:0">📥 即時匯入任一 AI 模型之預測 JSON</h3>
     <p style="font-size:0.84rem;color:var(--muted);margin:0 0 10px">
-      請將 GPT、Grok、DeepSeek、Qwen、Claude 或 Muse 依照「統一 JSON 規格書」產出的純文字 JSON 貼於下方，按下套用即可立即在看板中參與評比與排名（資料會暫存於您的瀏覽器）。
+      請將 GPT、Grok、DeepSeek、Qwen、Claude、Muse、Mistral、Kimi 或 GLM 依照「統一 JSON 規格書」產出的純文字 JSON 貼於下方，按下套用即可立即在看板中參與評比與排名（資料會暫存於您的瀏覽器）。
     </p>
     <textarea id="importTextarea" placeholder='{"id":"gpt","lastUpdate":"2026-11-15","mktForecast":{...},"top3Today":[...]}'></textarea>
     <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px">
