@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 07:30:15",
+  "generatedAt": "2026-12-20 10:10:10",
   "sourceFile": "arena_sync",
   "dataDate": {
     "asof": "2026-12-18 (週五收盤，週一 12/21 開盤展望)",
@@ -60,6 +60,30 @@
       "id": "qwen",
       "name": "Qwen",
       "icon": "🟣",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "targetDate": null
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "icon": "🔶",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "targetDate": null
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "icon": "🌙",
+      "status": "pending",
+      "lastUpdate": "待匯入 JSON",
+      "targetDate": null
+    },
+    {
+      "id": "glm",
+      "name": "GLM",
+      "icon": "💎",
       "status": "pending",
       "lastUpdate": "待匯入 JSON",
       "targetDate": null
