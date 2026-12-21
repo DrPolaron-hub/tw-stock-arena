@@ -11,6 +11,20 @@
 
   let DATA = null;
   let META = null;
+  // [Antigravity] 目前價位：後端 arena_sync.py 寫入 currentPrice/priceDate；以代號彙整，缺值顯示 —
+  let PRICE_MAP = new Map();
+  function buildPriceMap() {
+    PRICE_MAP = new Map();
+    (DATA.models || []).forEach(m => {
+      [...(m.top3Today || []), ...(m.stockHistory || [])].forEach(p => {
+        if (p && p.code != null && p.currentPrice != null && !isNaN(p.currentPrice)) PRICE_MAP.set(String(p.code), {price: p.currentPrice, date: p.priceDate});
+      });
+    });
+  }
+  const pxCell = (code, item) => {
+    const v = (item && item.currentPrice != null && !isNaN(item.currentPrice)) ? {price: item.currentPrice, date: item.priceDate} : PRICE_MAP.get(String(code));
+    return v ? `<td class="num px" title="資料日 ${esc(v.date || '')}">${fmt(v.price, 2)}</td>` : '<td class="num px">—</td>';
+  };
   function showBootError(err) {
     const box = $('bootError');
     if (box) { box.style.display = 'block'; box.textContent = '資料載入失敗：' + (err && err.message ? err.message : err) + '（請確認 data/arena.json 與 data/meta.json 是否存在）'; }
@@ -240,6 +254,7 @@
             <thead>
               <tr>
                 <th>代號與名稱</th>
+                <th class="num">目前價位</th>
                 <th>共識推薦模型</th>
                 <th>推薦數</th>
                 <th>短中長期診斷屬性</th>
@@ -249,11 +264,12 @@
               ${consensus.length ? consensus.map(c => `
                 <tr>
                   <td><b>${esc(c.code)} ${esc(c.name)}</b></td>
+                  ${pxCell(c.code)}
                   <td>${c.models.map(x => `<span class="badge b-info" style="margin-right:4px">${esc(x)}</span>`).join('')}</td>
                   <td><b>${c.models.length} / ${activeModels.length}</b></td>
                   <td><span class="badge b-gold">${esc(c.tags[0] || '—')}</span></td>
                 </tr>
-              `).join('') : '<tr><td colspan="4" style="text-align:center;color:var(--muted)">尚無推薦資料</td></tr>'}
+              `).join('') : '<tr><td colspan="5" style="text-align:center;color:var(--muted)">尚無推薦資料</td></tr>'}
             </tbody>
           </table>
         </div>
@@ -315,6 +331,7 @@
                 <th>進榜日期</th>
                 <th>推薦模型</th>
                 <th>個股代號與名稱</th>
+                <th class="num">目前價位</th>
                 <th class="num">當沖</th>
                 <th class="num">隔日沖</th>
                 <th class="num">週 (5日)</th>
@@ -328,13 +345,14 @@
                   <td><b>${esc(r.date)}</b></td>
                   <td><span class="badge">${r.modelIcon} ${esc(r.modelName)}</span></td>
                   <td><b>${esc(r.code)} ${esc(r.name)}</b></td>
+                  ${pxCell(r.code, r)}
                   <td class="num ${cls(r.retDay)}"><b>${pct(r.retDay)}</b></td>
                   <td class="num ${cls(r.retNext)}"><b>${pct(r.retNext)}</b></td>
                   <td class="num ${cls(r.ret5)}"><b>${pct(r.ret5)}</b></td>
                   <td class="num ${cls(r.ret20)}"><b>${pct(r.ret20)}</b></td>
                   <td><span class="badge ${r.tag && (r.tag.includes('雙強')||r.tag.includes('中期')) ? 'b-bull' : (r.tag && r.tag.includes('拉回') ? 'b-bear' : 'b-gold')}">${esc(r.tag || '—')}</span></td>
                 </tr>
-              `).join('') : '<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:18px">查無符合條件之個股診斷資料</td></tr>'}
+              `).join('') : '<tr><td colspan="9" style="text-align:center;color:var(--muted);padding:18px">查無符合條件之個股診斷資料</td></tr>'}
             </tbody>
           </table>
         </div>
@@ -375,13 +393,14 @@
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>順位</th><th>代號與名稱</th><th>低接區間</th><th>目標價</th><th>停損價</th><th>週期屬性診斷</th><th>入選理由</th></tr>
+              <tr><th>順位</th><th>代號與名稱</th><th class="num">目前價位</th><th>低接區間</th><th>目標價</th><th>停損價</th><th>週期屬性診斷</th><th>入選理由</th></tr>
             </thead>
             <tbody>
               ${(m.top3Today || []).map(p => `
                 <tr>
                   <td><b>#${p.rank}</b></td>
                   <td><b>${esc(p.code)} ${esc(p.name)}</b></td>
+                  ${pxCell(p.code, p)}
                   <td>${esc(p.entry)}</td>
                   <td class="up"><b>${esc(p.target)}</b></td>
                   <td class="down">${esc(p.stop)}</td>
@@ -443,7 +462,7 @@
             <div class="table-wrap">
               <table>
                 <thead>
-                  <tr><th>進榜日期</th><th>順位</th><th>個股</th><th class="num">當沖</th><th class="num">隔日沖</th><th class="num">週 (5日)</th><th class="num">月 (20日)</th><th>診斷</th></tr>
+                  <tr><th>進榜日期</th><th>順位</th><th>個股</th><th class="num">目前價位</th><th class="num">當沖</th><th class="num">隔日沖</th><th class="num">週 (5日)</th><th class="num">月 (20日)</th><th>診斷</th></tr>
                 </thead>
                 <tbody>
                   ${mFiltered.length ? mFiltered.map(r => `
@@ -451,13 +470,14 @@
                       <td><b>${esc(r.date)}</b></td>
                       <td>#${r.rank}</td>
                       <td><b>${esc(r.code)} ${esc(r.name)}</b></td>
+                      ${pxCell(r.code, r)}
                       <td class="num ${cls(r.retDay)}"><b>${pct(r.retDay)}</b></td>
                       <td class="num ${cls(r.retNext)}"><b>${pct(r.retNext)}</b></td>
                       <td class="num ${cls(r.ret5)}"><b>${pct(r.ret5)}</b></td>
                       <td class="num ${cls(r.ret20)}"><b>${pct(r.ret20)}</b></td>
                       <td><span class="badge">${esc(r.tag)}</span></td>
                     </tr>
-                  `).join('') : '<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:18px">查無符合篩選條件之個股紀錄</td></tr>'}
+                  `).join('') : '<tr><td colspan="9" style="text-align:center;color:var(--muted);padding:18px">查無符合篩選條件之個股紀錄</td></tr>'}
                 </tbody>
               </table>
             </div>
@@ -512,6 +532,7 @@
         DATA.models = DATA.models.map(m => ov[m.id] ? Object.assign({}, m, ov[m.id], {status:'active'}) : m);
       }
     } catch (e) {}
+    buildPriceMap();
     showAlertBanner();
     updateHdrMeta();
     renderNav();
