@@ -93,3 +93,7 @@ tbody tr:hover { background: var(--row-hover); }
 .filter-bar input:focus-visible, .filter-bar select:focus-visible, .modal textarea:focus-visible, .btn:focus-visible, .tab-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 #bootError { display: none; background: var(--up-soft); color: var(--up); border: 1px solid var(--up); border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; font-weight: 600; }
 .alert-card { border: 2px solid var(--up); background: var(--up-soft); color: var(--ink); }
+
+/* [Antigravity] 目前價位欄：靠右、等寬數字、深淺色皆用 --ink 保持對比 */
+td.px { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 84px; }
+th.px, td.px { text-align: right; }
