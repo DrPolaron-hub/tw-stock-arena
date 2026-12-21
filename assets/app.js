@@ -23,7 +23,7 @@
   }
   const pxCell = (code, item) => {
     const v = (item && item.currentPrice != null && !isNaN(item.currentPrice)) ? {price: item.currentPrice, date: item.priceDate} : PRICE_MAP.get(String(code));
-    return v ? `<td class="num px" title="資料日 ${esc(v.date || '')}">${fmt(v.price, 2)}</td>` : '<td class="num px">—</td>';
+    return v ? `<td class="num px" title="資料日 ${esc(v.date || '')}">${fmt(v.price, 1)}</td>` : '<td class="num px">—</td>';
   };
   function showBootError(err) {
     const box = $('bootError');
