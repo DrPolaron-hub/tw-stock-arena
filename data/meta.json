@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22 07:30:12",
+  "generatedAt": "2026-12-23 07:10:14",
   "sourceFile": "arena_sync",
   "dataDate": {
-    "asof": "2026-12-21 (週一收盤，週二 12/22 開盤展望)",
-    "marketClose": 39520.69,
-    "marketChg": 1083.31
+    "asof": "2026-12-22 (週二收盤，週三 12/23 開盤展望)",
+    "marketClose": 38667.49,
+    "marketChg": -853.2
   },
   "staleThresholdDays": 2,
   "models": [
@@ -13,80 +13,80 @@
       "name": "Gemini",
       "icon": "♊",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "claude",
       "name": "Claude",
       "icon": "🟠",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "muse",
       "name": "Muse",
       "icon": "🎨",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "gpt",
       "name": "GPT",
       "icon": "🟢",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "grok",
       "name": "Grok",
       "icon": "⚫",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
       "icon": "🔵",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "qwen",
       "name": "Qwen",
       "icon": "🟣",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "mistral",
       "name": "Mistral",
       "icon": "🔶",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "kimi",
       "name": "Kimi",
       "icon": "🌙",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     },
     {
       "id": "glm",
       "name": "GLM",
       "icon": "💎",
       "status": "active",
-      "lastUpdate": "2026-12-22",
-      "targetDate": "2026-12-22"
+      "lastUpdate": "2026-12-23",
+      "targetDate": "2026-12-23"
     }
   ],
   "alert": null
