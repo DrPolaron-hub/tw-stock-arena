@@ -97,3 +97,8 @@ tbody tr:hover { background: var(--row-hover); }
 /* [Antigravity] 目前價位欄：靠右、等寬數字、深淺色皆用 --ink 保持對比 */
 td.px { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 84px; }
 th.px, td.px { text-align: right; }
+
+/* [Antigravity] 榜首累積天數欄：靠右等寬、深淺色高對比提示 */
+th.r1, td.r1 { text-align: right; font-variant-numeric: tabular-nums; min-width: 96px; }
+.r1-val { color: var(--gold); font-weight: 700; cursor: help; border-bottom: 1px dotted var(--gold); }
+.r1-zero { color: var(--muted); cursor: help; }
