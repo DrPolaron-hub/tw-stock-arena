@@ -177,6 +177,7 @@
                 <th>狀態</th>
                 <th class="num">綜合評分</th>
                 <th class="num r1">榜首累積天數</th>
+                <th class="num r1" title="近 10 個已結算交易日內居綜合排名第 1 名之累積日數">近10交易日榜首</th>
                 <th class="num">大盤當日/隔日勝率</th>
                 <th class="num">大盤 MAE 誤差</th>
                 <th class="num">個股當沖均報</th>
@@ -201,6 +202,14 @@
                 const r1Tip = r1Days > 0
                   ? `統計區間：${r1Start} ～ ${r1End}（共 ${r1Total} 個已結算交易日）\n曾居榜首（${r1Days} 天）：${r1Dates.join('、')}`
                   : `統計區間：${r1Start} ～ ${r1End}（共 ${r1Total} 個已結算交易日）\n尚未曾居綜合排名第 1 名`;
+                const r10Days = Number.isFinite(m.rank1Days10) ? m.rank1Days10 : 0;
+                const r10Dates = Array.isArray(m.rank1Dates10) ? m.rank1Dates10 : [];
+                const r10Start = DATA.rank1Recent10Range?.start || '—';
+                const r10End = DATA.rank1Recent10Range?.end || '—';
+                const r10Total = DATA.rank1Recent10SettledDays ?? 0;
+                const r10Tip = r10Days > 0
+                  ? `近 10 交易日區間：${r10Start} ～ ${r10End}（共 ${r10Total} 個已結算交易日）\n曾居榜首（${r10Days} 天）：${r10Dates.join('、')}`
+                  : `近 10 交易日區間：${r10Start} ～ ${r10End}（共 ${r10Total} 個已結算交易日）\n尚未曾居綜合排名第 1 名`;
                 return `
                   <tr>
                     <td><b>${sc >= 0 ? '#' + (i+1) : '—'}</b></td>
@@ -208,6 +217,7 @@
                     <td><span class="badge ${m.status === 'active' ? 'b-info' : ''}">${m.status === 'active' ? '已上線' : '待匯入'}</span></td>
                     <td class="num"><b>${sc >= 0 ? fmt(sc, 1) + ' 分' : '—'}</b></td>
                     <td class="num r1" title="${esc(r1Tip)}">${r1Days > 0 ? `<span class="r1-val">${r1Days} 天</span>` : `<span class="r1-zero">${m.status === 'active' ? '0' : '—'}</span>`}</td>
+                    <td class="num r1" title="${esc(r10Tip)}">${r10Days > 0 ? `<span class="r1-val">${r10Days} 天</span>` : `<span class="r1-zero">${m.status === 'active' ? '0' : '—'}</span>`}</td>
                     <td class="num">${m.mktStats ? fmt(m.mktStats.hitRateDay, 1) + '%' : '—'}</td>
                     <td class="num">${m.mktStats ? fmt(m.mktStats.maeDay, 1) + ' 點' : '—'}</td>
                     <td class="num ${cls(sD.avg)}"><b>${pct(sD.avg)}</b></td>
