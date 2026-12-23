@@ -37,7 +37,11 @@
   }
   function updateHdrMeta(){ const c=(DATA.marketChg!=null&&!isNaN(DATA.marketChg))?'（'+pts(DATA.marketChg,2)+'）':''; const cl=(DATA.marketClose!=null&&!isNaN(DATA.marketClose))?fmt(DATA.marketClose,2)+' 點':'—'; const ns=(DATA.models||[]).map(m=>esc(m.name)).join('・'); $('hdrMeta').innerHTML='大盤基準：'+esc(DATA.asof||'—')+' 收盤 '+cl+c+' ｜ 涵蓋模型：'+ns; }
 
-  let curTab = 'overview'; // 'overview', 'diagnosis', or model id
+  let curTab = 'overview'; // 'overview', 'trend', 'diagnosis', or model id
+  let trendMode = 'index'; // 'index' | 'chg'
+  let trendRange = '30';   // '15' | '30' | 'all'
+  let trendVisible = null; // Set<string> ('actual' + model ids)
+  let trendChart = null;
   let diagQuery = '';
   let diagHorizon = 'all';
   let modelStockQuery = '';
@@ -63,6 +67,7 @@
   $('btnTheme').onclick = () => {
     const cur = document.documentElement.getAttribute('data-theme');
     applyTheme(cur === 'dark' ? 'light' : 'dark', true);
+    if (curTab === 'trend' && DATA) renderMain();
   };
   $('btnFont').onclick = () => document.documentElement.classList.toggle('font-lg');
   $('btnOpenImport').onclick = () => $('importModal').classList.add('open');
@@ -113,6 +118,7 @@
   function renderNav() {
     const tabs = [
       {id: 'overview', label: `🏆 ${DATA.models.length}大模型總覽 ＆ 排行榜`, active: true},
+      {id: 'trend', label: '📈 大盤預測趨勢圖', active: true},
       {id: 'diagnosis', label: '🔍 個股短中長期診斷（當沖／隔日沖／週／月）', active: true},
       ...DATA.models.map(m => ({id: m.id, label: `${m.icon} ${m.name}`, status: m.status}))
     ];
@@ -507,9 +513,423 @@
     `;
   }
 
+  function destroyTrendChart() {
+    if (trendChart) {
+      trendChart.destroy();
+      trendChart = null;
+    }
+  }
+
+  function parseMktTarget(h) {
+    const raw = String((h && h.date) || '');
+    const parts = raw.split('➔');
+    const base = (parts[0] || '').trim();
+    if (parts.length < 2) return {target: base, base: null};
+    const nums = parts[1].trim().split('/');
+    const mth = parseInt(nums[0], 10);
+    const dd = parseInt(nums[1], 10);
+    const by = parseInt(base.slice(0, 4), 10);
+    const bm = parseInt(base.slice(5, 7), 10);
+    const y = by + (mth < bm ? 1 : 0);
+    return {target: `${y}-${String(mth).padStart(2, '0')}-${String(dd).padStart(2, '0')}`, base};
+  }
+
+  function getTrendColor(id, fallback, isDark) {
+    const paletteDark = {
+      actual:   '#f8fafc',
+      gemini:   '#60a5fa',
+      claude:   '#fb923c',
+      muse:     '#c084fc',
+      gpt:      '#4ade80',
+      grok:     '#cbd5e1',
+      deepseek: '#38bdf8',
+      qwen:     '#a78bfa',
+      mistral:  '#f97316',
+      kimi:     '#22d3ee',
+      glm:      '#34d399'
+    };
+    const paletteLight = {
+      actual:   '#0f172a',
+      gemini:   '#1d4ed8',
+      claude:   '#c2410c',
+      muse:     '#7e22ce',
+      gpt:      '#15803d',
+      grok:     '#475569',
+      deepseek: '#0284c7',
+      qwen:     '#6d28d9',
+      mistral:  '#ea580c',
+      kimi:     '#0891b2',
+      glm:      '#059669'
+    };
+    const map = isDark ? paletteDark : paletteLight;
+    return map[id] || fallback || (isDark ? '#e2e8f0' : '#334155');
+  }
+
+  function buildTrendData() {
+    const seriesArr = Array.isArray(DATA.marketSeries) ? DATA.marketSeries : [];
+    const closeByDate = new Map();
+    const chgByDate = new Map();
+    const prevCloseByDate = new Map();
+    seriesArr.forEach((pt, idx) => {
+      if (!pt || !pt.date) return;
+      if (pt.close != null && !isNaN(pt.close)) closeByDate.set(pt.date, Number(pt.close));
+      if (pt.chg != null && !isNaN(pt.chg)) chgByDate.set(pt.date, Number(pt.chg));
+      if (idx > 0 && seriesArr[idx - 1].close != null) prevCloseByDate.set(pt.date, Number(seriesArr[idx - 1].close));
+    });
+
+    const settledSet = new Set();
+    const forecastSet = new Set();
+    const modelRecs = new Map();
+
+    (DATA.models || []).forEach(m => {
+      const mp = new Map();
+      (m.mktHistory || []).forEach(h => {
+        if (h.actualDay == null || h.predDay == null) return;
+        const {target, base} = parseMktTarget(h);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(target)) return;
+        settledSet.add(target);
+        const bc = (base && closeByDate.has(base)) ? closeByDate.get(base) : (prevCloseByDate.has(target) ? prevCloseByDate.get(target) : null);
+        const predChg = Number(h.predDay);
+        mp.set(target, {
+          predChg,
+          predIndex: bc != null ? Math.round((bc + predChg) * 10) / 10 : null,
+          baseClose: bc,
+          actualDay: Number(h.actualDay),
+          isForecast: false
+        });
+      });
+      modelRecs.set(m.id, mp);
+    });
+
+    const settledDates = [...settledSet].sort();
+    const latestSettled = settledDates.length ? settledDates[settledDates.length - 1] : null;
+    const latestActualClose = (latestSettled && closeByDate.has(latestSettled))
+      ? closeByDate.get(latestSettled)
+      : (DATA.marketClose != null && !isNaN(DATA.marketClose) ? Number(DATA.marketClose) : null);
+
+    (DATA.models || []).forEach(m => {
+      const f = m.mktForecast;
+      if (!f || !f.targetDate || f.dayPts == null || isNaN(f.dayPts)) return;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(f.targetDate)) return;
+      if (!latestSettled || f.targetDate > latestSettled) {
+        forecastSet.add(f.targetDate);
+        const mp = modelRecs.get(m.id);
+        const predChg = Number(f.dayPts);
+        mp.set(f.targetDate, {
+          predChg,
+          predIndex: latestActualClose != null ? Math.round((latestActualClose + predChg) * 10) / 10 : null,
+          baseClose: latestActualClose,
+          actualDay: null,
+          isForecast: true
+        });
+      }
+    });
+
+    const allDates = [...new Set([...settledDates, ...forecastSet])].sort();
+    const visibleDates = trendRange === 'all'
+      ? allDates
+      : allDates.slice(-parseInt(trendRange, 10));
+
+    const actualClose = visibleDates.map(d => closeByDate.has(d) ? closeByDate.get(d) : null);
+    const actualChg = visibleDates.map(d => {
+      if (chgByDate.has(d)) return chgByDate.get(d);
+      for (const m of (DATA.models || [])) {
+        const rec = modelRecs.get(m.id)?.get(d);
+        if (rec && rec.actualDay != null) return rec.actualDay;
+      }
+      return null;
+    });
+
+    const modelCounts = {};
+    (DATA.models || []).forEach(m => {
+      const mp = modelRecs.get(m.id);
+      let sCnt = 0, fCnt = 0;
+      mp.forEach(r => { if (r.isForecast) fCnt += 1; else sCnt += 1; });
+      modelCounts[m.id] = {settled: sCnt, forecast: fCnt};
+    });
+
+    return {
+      allDates,
+      settledDates,
+      forecastSet,
+      visibleDates,
+      actualClose,
+      actualChg,
+      actualSettledCount: settledDates.filter(d => closeByDate.has(d)).length,
+      modelRecs,
+      modelCounts
+    };
+  }
+
+  function ensureTrendVisible() {
+    if (trendVisible) return;
+    trendVisible = new Set(['actual', ...(DATA.models || []).map(m => m.id)]);
+  }
+
+  function renderTrend() {
+    ensureTrendVisible();
+    const td = buildTrendData();
+    const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+    const models = DATA.models || [];
+    const totalSeries = 1 + models.length;
+    const allRangeStart = td.settledDates.length ? td.settledDates[0] : '—';
+    const allRangeEnd = td.settledDates.length ? td.settledDates[td.settledDates.length - 1] : '—';
+    const hasForecast = td.forecastSet.size > 0;
+    const latestFc = hasForecast ? [...td.forecastSet].sort().slice(-1)[0] : null;
+    const visStart = td.visibleDates.length ? td.visibleDates[0] : '—';
+    const visEnd = td.visibleDates.length ? td.visibleDates[td.visibleDates.length - 1] : '—';
+
+    const actualColor = getTrendColor('actual', null, isDark);
+    const actualOn = trendVisible.has('actual');
+    const chips = [
+      `<button type="button" class="legend-chip is-actual ${actualOn ? '' : 'off'}" data-key="actual">
+        <span class="legend-swatch thick" style="background:${actualColor}"></span>
+        <span>📊 大盤實際走勢</span>
+        <span class="legend-cnt">(${td.actualSettledCount}日)</span>
+      </button>`,
+      ...models.map(m => {
+        const c = getTrendColor(m.id, m.color, isDark);
+        const on = trendVisible.has(m.id);
+        const cnt = td.modelCounts[m.id] || {settled: 0, forecast: 0};
+        const dashStyle = m.id === 'grok' ? `border-top:2px dashed ${c};height:0;background:transparent` : `background:${c}`;
+        return `<button type="button" class="legend-chip ${on ? '' : 'off'}" data-key="${esc(m.id)}" title="${esc(m.name)}：已結算 ${cnt.settled} 日${cnt.forecast ? ' ＋ 展望 ' + cnt.forecast + ' 日' : ''}">
+          <span class="legend-swatch" style="${dashStyle}"></span>
+          <span>${m.icon} ${esc(m.name)}</span>
+          <span class="legend-cnt">(${cnt.settled}日)</span>
+        </button>`;
+      })
+    ].join('');
+
+    const hasChartLib = typeof window.Chart !== 'undefined';
+
+    return `
+      <div class="card">
+        <h2>📈 大盤預測趨勢圖（${models.length} 家 AI 模型 ＋ 大盤實際走勢 ＝ 共 ${totalSeries} 條曲線）</h2>
+        <div class="trend-toolbar">
+          <div class="trend-group">
+            <span class="trend-lbl">檢視模式</span>
+            <button type="button" class="seg-btn ${trendMode === 'index' ? 'active' : ''}" data-mode="index">預測指數 vs 實際收盤</button>
+            <button type="button" class="seg-btn ${trendMode === 'chg' ? 'active' : ''}" data-mode="chg">單日漲跌點數對照</button>
+          </div>
+          <div class="trend-group">
+            <span class="trend-lbl">時間區間</span>
+            <button type="button" class="seg-btn ${trendRange === '15' ? 'active' : ''}" data-range="15">近 15 日</button>
+            <button type="button" class="seg-btn ${trendRange === '30' ? 'active' : ''}" data-range="30">近 30 日</button>
+            <button type="button" class="seg-btn ${trendRange === 'all' ? 'active' : ''}" data-range="all">全部歷史</button>
+          </div>
+          <div class="trend-group">
+            <span class="trend-lbl">快速篩選</span>
+            <button type="button" class="seg-btn" data-preset="all">全選（${totalSeries} 條）</button>
+            <button type="button" class="seg-btn" data-preset="actual">僅看大盤</button>
+            <button type="button" class="seg-btn" data-preset="top3">只看前 3 名</button>
+          </div>
+        </div>
+        <div class="legend-bar" id="trendLegend">${chips}</div>
+        <div class="chart-box">
+          ${hasChartLib
+            ? '<canvas id="trendCanvas"></canvas>'
+            : '<div class="trend-empty">無法載入圖表元件 Chart.js（請檢查網路或 CDN 連線後重新整理頁面）。</div>'}
+        </div>
+        <p class="trend-note">
+          <b>對齊口徑與顯示區間：</b>目前圖表顯示 <b>${esc(visStart)} ～ ${esc(visEnd)}</b>（完整已結算區間 ${esc(allRangeStart)} ～ ${esc(allRangeEnd)}${latestFc ? '；含待結算展望日 ' + esc(latestFc) : ''}）。
+          「預測指數 vs 實際收盤」模式以 <b>前一日真實收盤指數 ＋ 該 AI 預測 dayPts</b> 還原各模型目標收盤點位；
+          「單日漲跌點數對照」模式直接對照 <b>AI 預測 dayPts</b> 與 <b>大盤實際漲跌點數</b>（含 0 軸虛線）。
+          較晚加入或當日無預測之模型一律維持缺值斷開（不補 0、不偽造連線）。
+        </p>
+      </div>
+    `;
+  }
+
+  function mountTrendChart() {
+    destroyTrendChart();
+    const canvas = $('trendCanvas');
+    if (!canvas || typeof window.Chart === 'undefined') return;
+    ensureTrendVisible();
+    const td = buildTrendData();
+    const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+    const gridColor = isDark ? 'rgba(148,163,184,0.16)' : 'rgba(100,116,139,0.18)';
+    const tickColor = isDark ? '#cbd5e1' : '#475569';
+    const zeroColor = isDark ? 'rgba(248,250,252,0.45)' : 'rgba(15,23,42,0.45)';
+
+    const labels = td.visibleDates.map(d => {
+      const mmdd = `${d.slice(5, 7)}/${d.slice(8, 10)}`;
+      return td.forecastSet.has(d) ? `${mmdd}*` : mmdd;
+    });
+
+    const datasets = [];
+    const actualArr = trendMode === 'index' ? td.actualClose : td.actualChg;
+    if (trendVisible.has('actual')) {
+      const c = getTrendColor('actual', null, isDark);
+      datasets.push({
+        label: '📊 大盤實際走勢',
+        key: 'actual',
+        data: actualArr,
+        borderColor: c,
+        backgroundColor: c,
+        borderWidth: 3.2,
+        pointRadius: 3.2,
+        pointHoverRadius: 5.5,
+        tension: 0.12,
+        spanGaps: false,
+        order: 0
+      });
+    }
+
+    (DATA.models || []).forEach((m, idx) => {
+      if (!trendVisible.has(m.id)) return;
+      const c = getTrendColor(m.id, m.color, isDark);
+      const mp = td.modelRecs.get(m.id);
+      const ptsArr = td.visibleDates.map(d => {
+        const rec = mp ? mp.get(d) : null;
+        if (!rec) return null;
+        return trendMode === 'index' ? rec.predIndex : rec.predChg;
+      });
+      datasets.push({
+        label: `${m.icon} ${m.name}`,
+        key: m.id,
+        data: ptsArr,
+        borderColor: c,
+        backgroundColor: c,
+        borderWidth: 1.8,
+        borderDash: m.id === 'grok' ? [5, 3] : [],
+        pointRadius: 2.5,
+        pointHoverRadius: 5,
+        tension: 0.12,
+        spanGaps: false,
+        order: idx + 1
+      });
+    });
+
+    const zeroLinePlugin = {
+      id: 'twArenaZeroLine',
+      beforeDraw(chart) {
+        if (trendMode !== 'chg') return;
+        const yScale = chart.scales.y;
+        if (!yScale || yScale.min > 0 || yScale.max < 0) return;
+        const y = yScale.getPixelForValue(0);
+        const {left, right} = chart.chartArea;
+        const ctx = chart.ctx;
+        ctx.save();
+        ctx.beginPath();
+        ctx.setLineDash([6, 4]);
+        ctx.strokeStyle = zeroColor;
+        ctx.lineWidth = 1.4;
+        ctx.moveTo(left, y);
+        ctx.lineTo(right, y);
+        ctx.stroke();
+        ctx.restore();
+      }
+    };
+
+    trendChart = new window.Chart(canvas.getContext('2d'), {
+      type: 'line',
+      data: {labels, datasets},
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        animation: {duration: 220},
+        interaction: {mode: 'index', intersect: false},
+        plugins: {
+          legend: {display: false},
+          tooltip: {
+            backgroundColor: isDark ? 'rgba(15,23,42,0.95)' : 'rgba(255,255,255,0.97)',
+            titleColor: isDark ? '#f8fafc' : '#0f172a',
+            bodyColor: isDark ? '#e2e8f0' : '#1e293b',
+            borderColor: isDark ? '#334155' : '#cbd5e1',
+            borderWidth: 1,
+            padding: 10,
+            boxPadding: 5,
+            itemSort: (a, b) => (a.dataset.key === 'actual' ? -1 : b.dataset.key === 'actual' ? 1 : a.datasetIndex - b.datasetIndex),
+            callbacks: {
+              title: items => {
+                if (!items.length) return '';
+                const d = td.visibleDates[items[0].dataIndex];
+                return d + (td.forecastSet.has(d) ? '（待結算展望）' : '');
+              },
+              label: item => {
+                const v = item.parsed.y;
+                if (v == null || isNaN(v)) return null;
+                const dIdx = item.dataIndex;
+                const d = td.visibleDates[dIdx];
+                const act = actualArr[dIdx];
+                if (item.dataset.key === 'actual') {
+                  return trendMode === 'index'
+                    ? ` ${item.dataset.label}: ${fmt(v, 2)} 點`
+                    : ` ${item.dataset.label}: ${pts(v, 1)}`;
+                }
+                const valStr = trendMode === 'index' ? `${fmt(v, 1)} 點` : pts(v, 0);
+                if (act == null || isNaN(act) || td.forecastSet.has(d)) {
+                  return ` ${item.dataset.label}: ${valStr}（待結算）`;
+                }
+                const diff = v - act;
+                return ` ${item.dataset.label}: ${valStr}（誤差 ${diff > 0 ? '+' : ''}${fmt(diff, 1)} 點）`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            ticks: {color: tickColor, maxRotation: 45, minRotation: 0, font: {size: 11}},
+            grid: {color: gridColor}
+          },
+          y: {
+            ticks: {
+              color: tickColor,
+              font: {size: 11},
+              callback: v => trendMode === 'index' ? Number(v).toLocaleString('en-US') : `${v > 0 ? '+' : ''}${Number(v).toLocaleString('en-US')}`
+            },
+            grid: {color: gridColor}
+          }
+        }
+      },
+      plugins: [zeroLinePlugin]
+    });
+  }
+
+  function bindTrendEvents() {
+    document.querySelectorAll('[data-mode]').forEach(btn => {
+      btn.onclick = () => { trendMode = btn.dataset.mode; renderMain(); };
+    });
+    document.querySelectorAll('[data-range]').forEach(btn => {
+      btn.onclick = () => { trendRange = btn.dataset.range; renderMain(); };
+    });
+    document.querySelectorAll('[data-preset]').forEach(btn => {
+      btn.onclick = () => {
+        const p = btn.dataset.preset;
+        if (p === 'all') {
+          trendVisible = new Set(['actual', ...(DATA.models || []).map(m => m.id)]);
+        } else if (p === 'actual') {
+          trendVisible = new Set(['actual']);
+        } else if (p === 'top3') {
+          const top3 = [...(DATA.models || [])]
+            .filter(m => m.status === 'active')
+            .sort((a, b) => calcModelScore(b) - calcModelScore(a))
+            .slice(0, 3)
+            .map(m => m.id);
+          trendVisible = new Set(['actual', ...top3]);
+        }
+        renderMain();
+      };
+    });
+    document.querySelectorAll('#trendLegend .legend-chip').forEach(btn => {
+      btn.onclick = () => {
+        ensureTrendVisible();
+        const k = btn.dataset.key;
+        if (trendVisible.has(k)) trendVisible.delete(k);
+        else trendVisible.add(k);
+        renderMain();
+      };
+    });
+  }
+
   function renderMain() {
+    if (curTab !== 'trend') destroyTrendChart();
     if (curTab === 'overview') {
       $('mainBox').innerHTML = renderOverview();
+    } else if (curTab === 'trend') {
+      $('mainBox').innerHTML = renderTrend();
+      bindTrendEvents();
+      mountTrendChart();
     } else if (curTab === 'diagnosis') {
       $('mainBox').innerHTML = renderDiagnosis();
       $('diagInput').oninput = e => { diagQuery = e.target.value; renderMain(); $('diagInput').focus(); };
