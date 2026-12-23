@@ -176,6 +176,7 @@
                 <th>AI 模型</th>
                 <th>狀態</th>
                 <th class="num">綜合評分</th>
+                <th class="num r1">榜首累積天數</th>
                 <th class="num">大盤當日/隔日勝率</th>
                 <th class="num">大盤 MAE 誤差</th>
                 <th class="num">個股當沖均報</th>
@@ -192,12 +193,21 @@
                 const sN = calcStats(sh.map(r => r.retNext));
                 const s5 = calcStats(sh.map(r => r.ret5));
                 const s20 = calcStats(sh.map(r => r.ret20));
+                const r1Days = Number.isFinite(m.rank1Days) ? m.rank1Days : 0;
+                const r1Dates = Array.isArray(m.rank1Dates) ? m.rank1Dates : [];
+                const r1Start = DATA.rank1Range?.start || '—';
+                const r1End = DATA.rank1Range?.end || '—';
+                const r1Total = DATA.rank1SettledDays ?? 0;
+                const r1Tip = r1Days > 0
+                  ? `統計區間：${r1Start} ～ ${r1End}（共 ${r1Total} 個已結算交易日）\n曾居榜首（${r1Days} 天）：${r1Dates.join('、')}`
+                  : `統計區間：${r1Start} ～ ${r1End}（共 ${r1Total} 個已結算交易日）\n尚未曾居綜合排名第 1 名`;
                 return `
                   <tr>
                     <td><b>${sc >= 0 ? '#' + (i+1) : '—'}</b></td>
                     <td><b>${m.icon} ${esc(m.name)}</b></td>
                     <td><span class="badge ${m.status === 'active' ? 'b-info' : ''}">${m.status === 'active' ? '已上線' : '待匯入'}</span></td>
                     <td class="num"><b>${sc >= 0 ? fmt(sc, 1) + ' 分' : '—'}</b></td>
+                    <td class="num r1" title="${esc(r1Tip)}">${r1Days > 0 ? `<span class="r1-val">${r1Days} 天</span>` : `<span class="r1-zero">${m.status === 'active' ? '0' : '—'}</span>`}</td>
                     <td class="num">${m.mktStats ? fmt(m.mktStats.hitRateDay, 1) + '%' : '—'}</td>
                     <td class="num">${m.mktStats ? fmt(m.mktStats.maeDay, 1) + ' 點' : '—'}</td>
                     <td class="num ${cls(sD.avg)}"><b>${pct(sD.avg)}</b></td>
