@@ -2022,7 +2022,9 @@
         "2026-11-20",
         "2026-11-23",
         "2026-12-07"
-      ]
+      ],
+      "rank1Days10": 0,
+      "rank1Dates10": []
     },
     {
       "id": "claude",
@@ -3332,7 +3334,9 @@
       "rank1Days": 1,
       "rank1Dates": [
         "2026-11-16"
-      ]
+      ],
+      "rank1Days10": 0,
+      "rank1Dates10": []
     },
     {
       "id": "muse",
@@ -4601,6 +4605,15 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-23"
+      ],
+      "rank1Days10": 6,
+      "rank1Dates10": [
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-23"
       ]
     },
     {
@@ -5590,6 +5603,11 @@
         "2026-11-25",
         "2026-11-30",
         "2026-12-01",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "rank1Days10": 2,
+      "rank1Dates10": [
         "2026-12-11",
         "2026-12-14"
       ]
@@ -7010,7 +7028,9 @@
       "rank1Days": 1,
       "rank1Dates": [
         "2026-11-18"
-      ]
+      ],
+      "rank1Days10": 0,
+      "rank1Dates10": []
     },
     {
       "id": "deepseek",
@@ -7238,6 +7258,10 @@
       "rank1Days": 1,
       "rank1Dates": [
         "2026-12-22"
+      ],
+      "rank1Days10": 1,
+      "rank1Dates10": [
+        "2026-12-22"
       ]
     },
     {
@@ -7464,7 +7488,9 @@
         }
       ],
       "rank1Days": 0,
-      "rank1Dates": []
+      "rank1Dates": [],
+      "rank1Days10": 0,
+      "rank1Dates10": []
     },
     {
       "id": "mistral",
@@ -7690,7 +7716,9 @@
         }
       ],
       "rank1Days": 0,
-      "rank1Dates": []
+      "rank1Dates": [],
+      "rank1Days10": 0,
+      "rank1Dates10": []
     },
     {
       "id": "kimi",
@@ -7916,7 +7944,9 @@
         }
       ],
       "rank1Days": 0,
-      "rank1Dates": []
+      "rank1Dates": [],
+      "rank1Days10": 0,
+      "rank1Dates10": []
     },
     {
       "id": "glm",
@@ -8144,6 +8174,10 @@
       "rank1Days": 1,
       "rank1Dates": [
         "2026-12-21"
+      ],
+      "rank1Days10": 1,
+      "rank1Dates10": [
+        "2026-12-21"
       ]
     }
   ],
@@ -8151,6 +8185,11 @@
   "rank1SettledDays": 28,
   "rank1Range": {
     "start": "2026-11-16",
+    "end": "2026-12-23"
+  },
+  "rank1Recent10SettledDays": 10,
+  "rank1Recent10Range": {
+    "start": "2026-12-10",
     "end": "2026-12-23"
   },
   "rank1TieDays": []
