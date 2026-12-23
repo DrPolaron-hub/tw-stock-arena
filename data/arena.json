@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-22 (週二收盤，週三 12/23 開盤展望)",
-  "marketClose": 38667.49,
-  "marketChg": -853.2,
+  "asof": "2026-12-23 (週三收盤，週四 12/24 開盤展望)",
+  "marketClose": 37271.13,
+  "marketChg": -1396.36,
   "models": [
     {
       "id": "gemini",
@@ -9,58 +9,58 @@
       "icon": "♊",
       "color": "#1d4ed8",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": -460,
-        "nextPts": 110,
-        "weekPts": -180,
-        "monthPts": 650,
-        "note": "依據 2026-12-22 最新收盤數據（加權 38,667.49 點，-853.20 點 / -2.16%；VIX 37.42 觸發 R-M1 負乖離歸零、期現正價差 +284.51 點觸發 R-M0 反轉警戒）：費半重挫 -4.57%、台積 ADR 跌 -3.05%（347.12）、期指均值 -434.06 點、外資賣超 158.11 億且台幣貶至 33.108，惟官銀護盤 +48.78 億、投信大台多單續鎖 96.85%、反散戶多空比升至 +0.2457。AI 五因子預估當日 -460 點（中樞 38,207，區間 37,800～38,650；對照 Excel 原表 -557 點），隔日反彈 +110、週 5 日 -180、月 20 日 +650。Top 3 鎖定抗跌強勢弱換強標的：3005 神基、4105 東洋、2609 陽明。"
+        "targetDate": "2026-12-24",
+        "dayPts": 608,
+        "nextPts": 150,
+        "weekPts": 820,
+        "monthPts": 1450,
+        "note": "依據 2026-12-23 最新大盤收盤與夜盤數據（加權 37,271.13 點，-1,396.36 點 / -3.61%，20MA 負乖離 -4.40%，台灣 VIX 39.14 觸發 R-M1 負乖離歸零防呆）：夜盤期指均值強烈反轉至 +688.74 點（周 +695.5、月 +738.88、半年 +631.86）、費半 +1.75%、台積 ADR 349.74（+0.75%）、台幣升至 33.044、外資現貨轉買超 +104.37 億、官銀大幅加碼護盤 +131.95 億、投信大台多單續鎖 96.26%、上市融資金額大減 41.03 億；惟上漲家數比冰點 18.35%、外資選權多單降至 59.40%。AI 五因子預估當日 +608 點（中樞 37,879，區間 37,450～38,350；對照 Excel 原表算式 -217 點存在落後效應），隔日 +150、週 5 日 +820、月 20 日 +1,450。Top 3 鎖定 12/23 三大法人逆勢買超之強勢弱換強標的：2609 陽明、3005 神基、1476 儒鴻。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "3005",
-          "name": "神基",
-          "entry": "118.5～121.5",
-          "target": "134.0",
-          "stop": "115.0",
-          "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "12/22 大盤重挫 853 點之際逆勢收紅 +0.83% 至 122.00 元（量比 2.91 放量），穩站季線 117.60；三策略共振（C2/C4/C5）＋弱換強＋融資大退、法人連買 14 日、合理價且融資使用率僅 4.41%。",
-          "currentPrice": 122.0,
-          "priceDate": "2026-12-22"
-        },
-        {
-          "rank": 2,
-          "code": "4105",
-          "name": "東洋",
-          "entry": "87.5～90.0",
-          "target": "99.0",
-          "stop": "84.5",
-          "horizonTag": "🏦 適合長期(月/20日)",
-          "reason": "12/22 逆勢收紅 +0.90% 至 90.10 元（量比 1.12），穩站季線 78.52；雙策略共振（C1/C2）＋弱換強＋小增健康、法人連買 18 日、便宜價且融資使用率僅 0.91%，防禦性極佳。",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
-        },
-        {
-          "rank": 3,
           "code": "2609",
           "name": "陽明",
           "entry": "58.8～60.5",
           "target": "67.0",
           "stop": "56.8",
           "horizonTag": "🏦 適合長期(月/20日)",
-          "reason": "12/22 逆勢收紅 +0.83% 至 60.80 元（量比 0.87），穩站季線 58.76；三策略共振（C1/C2/C4）＋弱換強＋吸籌階段＋小退、12/22 三大法人合計買超 3,783 張（投信 +2,630、外資 +1,161）、合理價且融資使用率僅 2.76%。",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "reason": "12/23 大盤重挫 1,396 點之際三大法人逆勢買超 +3,066 張（投信 +2,452、外資 +729），連續吸籌；最新個股庫 12/22 收 60.80 元穩站季線 58.76，三策略共振（C1/C2/C4）＋弱換強＋吸籌＋小退、合理價且融資使用率僅 2.76%。",
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "rank": 2,
+          "code": "3005",
+          "name": "神基",
+          "entry": "118.5～121.5",
+          "target": "134.0",
+          "stop": "115.0",
+          "horizonTag": "📈 適合中期(週/5日)",
+          "reason": "12/23 三大法人逆勢買超 +1,327 張（投信大買 +2,182、自營 +107）；最新個股庫 12/22 收 122.00 元放量抗跌穩站季線 117.60，三策略共振（C2/C4/C5）＋弱換強＋融資大退、合理價且融資使用率僅 4.41%。",
+          "currentPrice": 123.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "rank": 3,
+          "code": "1476",
+          "name": "儒鴻",
+          "entry": "388.0～396.0",
+          "target": "435.0",
+          "stop": "372.0",
+          "horizonTag": "🏦 適合長期(月/20日)",
+          "reason": "12/23 三大法人同步買超 +234 張（外資 +82、投信 +143、自營 +9）；最新個股庫 12/22 收 396.50 元（+1.54% 紅K）穩站季線 309.70，雙策略共振（C1/C3）＋弱換強＋吸籌＋小退、便宜價且融資使用率僅 1.60%。",
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 64.0,
-        "maeDay": 969.8,
-        "hitRateWeek": 50.0,
-        "hitRateMonth": 50.0
+        "hitRateDay": 65.4,
+        "maeDay": 968.5,
+        "hitRateWeek": 52.9,
+        "hitRateMonth": 33.3
       },
       "mktHistory": [
         {
@@ -156,7 +156,7 @@
           "predWeek": 555.0,
           "actualWeek": 3056.6,
           "predMonth": 1200.0,
-          "actualMonth": null,
+          "actualMonth": -924.3,
           "hitDay": true
         },
         {
@@ -322,7 +322,7 @@
           "predNext": 160.0,
           "actualNext": 1400.7,
           "predWeek": 320.0,
-          "actualWeek": null,
+          "actualWeek": 404.6,
           "predMonth": 1050.0,
           "actualMonth": null,
           "hitDay": false
@@ -362,22 +362,76 @@
           "predMonth": 1200.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -460.0,
+          "actualDay": -1396.4,
+          "predNext": 110.0,
+          "actualNext": -1396.4,
+          "predWeek": -180.0,
+          "actualWeek": null,
+          "predMonth": 650.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "3005",
+          "name": "神基",
+          "retDay": 0.82,
+          "retNext": null,
+          "ret5": 0.82,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 123.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "4105",
+          "name": "東洋",
+          "retDay": 2.0,
+          "retNext": null,
+          "ret5": 2.0,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": -0.99,
+          "retNext": null,
+          "ret5": -0.99,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "2603",
           "name": "長榮",
           "retDay": -0.95,
-          "retNext": null,
-          "ret5": -0.95,
-          "ret5Days": 1,
+          "retNext": -2.1,
+          "ret5": -2.1,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -385,13 +439,13 @@
           "code": "3045",
           "name": "台灣大",
           "retDay": -0.78,
-          "retNext": null,
-          "ret5": -0.78,
-          "ret5Days": 1,
+          "retNext": -1.57,
+          "ret5": -1.57,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -399,13 +453,13 @@
           "code": "1216",
           "name": "統一",
           "retDay": -0.26,
-          "retNext": null,
-          "ret5": -0.26,
-          "ret5Days": 1,
+          "retNext": -0.52,
+          "ret5": -0.52,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -414,12 +468,12 @@
           "name": "長榮",
           "retDay": 4.17,
           "retNext": 3.18,
-          "ret5": 3.18,
-          "ret5Days": 2,
+          "ret5": 1.99,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -428,12 +482,12 @@
           "name": "台灣大",
           "retDay": -0.78,
           "retNext": -1.56,
-          "ret5": -1.56,
-          "ret5Days": 2,
+          "ret5": -2.33,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -442,12 +496,12 @@
           "name": "統一",
           "retDay": 0.26,
           "retNext": 0.0,
-          "ret5": 0.0,
-          "ret5Days": 2,
+          "ret5": -0.26,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -456,12 +510,12 @@
           "name": "長榮",
           "retDay": -0.2,
           "retNext": 3.97,
-          "ret5": 2.98,
-          "ret5Days": 3,
+          "ret5": 1.79,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -470,12 +524,12 @@
           "name": "台灣大",
           "retDay": 1.18,
           "retNext": 0.39,
-          "ret5": -0.39,
-          "ret5Days": 3,
+          "ret5": -1.18,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -484,12 +538,12 @@
           "name": "統一",
           "retDay": 1.05,
           "retNext": 1.31,
-          "ret5": 1.05,
-          "ret5Days": 3,
+          "ret5": 0.79,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -498,12 +552,12 @@
           "name": "長榮",
           "retDay": 3.49,
           "retNext": 3.29,
-          "ret5": 6.57,
-          "ret5Days": 4,
+          "ret5": 5.34,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -512,12 +566,12 @@
           "name": "台灣大",
           "retDay": -1.93,
           "retNext": -0.77,
-          "ret5": -2.32,
-          "ret5Days": 4,
+          "ret5": -3.09,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -526,12 +580,12 @@
           "name": "統一",
           "retDay": -1.29,
           "retNext": -0.26,
-          "ret5": -0.26,
-          "ret5Days": 4,
+          "ret5": -0.52,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -544,8 +598,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -558,8 +612,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 58.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 59.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -572,8 +626,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -586,8 +640,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -600,8 +654,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 58.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 59.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -614,8 +668,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -628,8 +682,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -642,8 +696,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 58.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 59.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -656,8 +710,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-11",
@@ -670,8 +724,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-11",
@@ -684,8 +738,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 58.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 59.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-11",
@@ -698,8 +752,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 38.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -712,8 +766,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -726,8 +780,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 38.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -740,8 +794,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -754,8 +808,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -768,8 +822,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -782,8 +836,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 215.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 210.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-07",
@@ -796,8 +850,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-07",
@@ -810,8 +864,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-07",
@@ -824,8 +878,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 215.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 210.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -838,8 +892,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -852,8 +906,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 33.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 32.65,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -866,8 +920,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -880,8 +934,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -894,8 +948,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -908,8 +962,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -922,8 +976,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 215.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 210.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -936,8 +990,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -950,8 +1004,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 187.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 187.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -964,8 +1018,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 1600.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1560.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -978,8 +1032,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 187.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 187.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -992,8 +1046,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 828.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 812.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -1006,8 +1060,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -1020,8 +1074,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -1034,8 +1088,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -1048,8 +1102,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 209.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 206.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -1062,8 +1116,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 623.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -1076,8 +1130,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 4665.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 4200.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -1088,10 +1142,10 @@
           "retNext": -0.55,
           "ret5": 2.52,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 0.0,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -1102,10 +1156,10 @@
           "retNext": -1.39,
           "ret5": 1.39,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 1.58,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -1116,10 +1170,10 @@
           "retNext": 4.97,
           "ret5": 8.22,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 22.95,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 345.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 359.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -1132,8 +1186,8 @@
           "ret5Days": 5,
           "ret20": 11.1,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -1146,8 +1200,8 @@
           "ret5Days": 5,
           "ret20": -5.1,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 24.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 23.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -1160,8 +1214,8 @@
           "ret5Days": 5,
           "ret20": 18.12,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 345.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 359.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -1174,8 +1228,8 @@
           "ret5Days": 5,
           "ret20": -0.52,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 193.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 190.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -1188,8 +1242,8 @@
           "ret5Days": 5,
           "ret20": -1.54,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 130.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 123.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -1202,8 +1256,8 @@
           "ret5Days": 5,
           "ret20": 14.49,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-13",
@@ -1216,8 +1270,8 @@
           "ret5Days": 1,
           "ret20": null,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 23.05,
-          "priceDate": "2026-12-22"
+          "currentPrice": 23.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-13",
@@ -1230,8 +1284,8 @@
           "ret5Days": 1,
           "ret20": null,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-13",
@@ -1244,8 +1298,8 @@
           "ret5Days": 1,
           "ret20": null,
           "tag": "🛡️ 溫和穩健",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-12",
@@ -1258,8 +1312,8 @@
           "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-12",
@@ -1272,8 +1326,8 @@
           "ret5Days": 2,
           "ret20": null,
           "tag": "🛡️ 溫和穩健",
-          "currentPrice": 31.3,
-          "priceDate": "2026-12-22"
+          "currentPrice": 31.45,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-12",
@@ -1286,8 +1340,8 @@
           "ret5Days": 2,
           "ret20": null,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 33.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 32.65,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-11",
@@ -1300,8 +1354,8 @@
           "ret5Days": 3,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 24.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 23.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-11",
@@ -1314,8 +1368,8 @@
           "ret5Days": 3,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 32.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 31.85,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-11",
@@ -1328,8 +1382,8 @@
           "ret5Days": 3,
           "ret20": null,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 19.7,
-          "priceDate": "2026-12-22"
+          "currentPrice": 19.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-10",
@@ -1342,8 +1396,8 @@
           "ret5Days": 4,
           "ret20": null,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-10",
@@ -1356,8 +1410,8 @@
           "ret5Days": 4,
           "ret20": null,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-10",
@@ -1370,8 +1424,8 @@
           "ret5Days": 4,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 32.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 31.85,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-09",
@@ -1384,8 +1438,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-09",
@@ -1398,8 +1452,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-09",
@@ -1412,8 +1466,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-20",
@@ -1426,8 +1480,8 @@
           "ret5Days": null,
           "ret20": null,
           "tag": "🛡️ 持平整理",
-          "currentPrice": 69.3,
-          "priceDate": "2026-12-22"
+          "currentPrice": 68.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-20",
@@ -1440,8 +1494,8 @@
           "ret5Days": null,
           "ret20": null,
           "tag": "⚡ 短線偏強",
-          "currentPrice": 34.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 35.45,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-20",
@@ -1455,7 +1509,7 @@
           "ret20": null,
           "tag": "🛡️ 持平整理",
           "currentPrice": 13.5,
-          "priceDate": "2026-12-22"
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-19",
@@ -1468,8 +1522,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 59.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 59.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-19",
@@ -1482,8 +1536,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-19",
@@ -1496,8 +1550,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 55.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 55.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-16",
@@ -1510,8 +1564,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 211.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 201.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-16",
@@ -1524,8 +1578,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 9.92,
-          "priceDate": "2026-12-22"
+          "currentPrice": 9.76,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-16",
@@ -1538,8 +1592,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 28.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 28.05,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-15",
@@ -1552,8 +1606,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 118.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 113.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-15",
@@ -1566,8 +1620,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 13.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 13.8,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-15",
@@ -1580,8 +1634,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 95.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 94.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-14",
@@ -1594,8 +1648,8 @@
           "ret5Days": 5,
           "ret20": -13.21,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 132.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 128.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-14",
@@ -1608,8 +1662,8 @@
           "ret5Days": 5,
           "ret20": 0.44,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 95.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 94.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-14",
@@ -1622,8 +1676,8 @@
           "ret5Days": 5,
           "ret20": -11.15,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 66.7,
-          "priceDate": "2026-12-22"
+          "currentPrice": 65.8,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-13",
@@ -1636,8 +1690,8 @@
           "ret5Days": 5,
           "ret20": -2.98,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 60.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.4,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-13",
@@ -1650,8 +1704,8 @@
           "ret5Days": 5,
           "ret20": -2.18,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 95.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 94.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-13",
@@ -1664,8 +1718,8 @@
           "ret5Days": 5,
           "ret20": -16.14,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 48.25,
-          "priceDate": "2026-12-22"
+          "currentPrice": 46.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-12",
@@ -1678,8 +1732,8 @@
           "ret5Days": 5,
           "ret20": -16.19,
           "tag": "🛡️ 溫和穩健",
-          "currentPrice": 57.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 56.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-12",
@@ -1692,8 +1746,8 @@
           "ret5Days": 5,
           "ret20": -4.53,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 26.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 26.55,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-12",
@@ -1706,8 +1760,8 @@
           "ret5Days": 5,
           "ret20": 0.63,
           "tag": "🛡️ 溫和穩健",
-          "currentPrice": 128.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-08",
@@ -1720,8 +1774,8 @@
           "ret5Days": 5,
           "ret20": -6.77,
           "tag": "⚡ 適合當沖/隔日沖",
-          "currentPrice": 191.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 183.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-08",
@@ -1734,8 +1788,8 @@
           "ret5Days": 5,
           "ret20": -8.6,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 70.3,
-          "priceDate": "2026-12-22"
+          "currentPrice": 69.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-08",
@@ -1749,7 +1803,7 @@
           "ret20": -9.89,
           "tag": "🛡️ 溫和穩健",
           "currentPrice": 25.8,
-          "priceDate": "2026-12-22"
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-07",
@@ -1762,8 +1816,8 @@
           "ret5Days": 5,
           "ret20": -30.53,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 118.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 113.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-07",
@@ -1776,8 +1830,8 @@
           "ret5Days": 5,
           "ret20": -4.72,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 26.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 26.55,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-07",
@@ -1790,8 +1844,8 @@
           "ret5Days": 5,
           "ret20": -6.75,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 10.3,
-          "priceDate": "2026-12-22"
+          "currentPrice": 10.25,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-06",
@@ -1804,8 +1858,8 @@
           "ret5Days": 5,
           "ret20": 20.66,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 187.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 187.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-06",
@@ -1818,8 +1872,8 @@
           "ret5Days": 5,
           "ret20": 5.15,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 13.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 13.8,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-06",
@@ -1832,8 +1886,8 @@
           "ret5Days": 5,
           "ret20": -4.65,
           "tag": "🛡️ 溫和穩健",
-          "currentPrice": 19.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 19.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-05",
@@ -1846,8 +1900,8 @@
           "ret5Days": 5,
           "ret20": -4.96,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 58.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 58.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-05",
@@ -1860,8 +1914,8 @@
           "ret5Days": 5,
           "ret20": -22.91,
           "tag": "🛡️ 溫和穩健",
-          "currentPrice": 530.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 496.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-05",
@@ -1874,8 +1928,8 @@
           "ret5Days": 5,
           "ret20": 1.16,
           "tag": "📈 適合中期(5~20日)",
-          "currentPrice": 27.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 27.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-02",
@@ -1888,8 +1942,8 @@
           "ret5Days": 5,
           "ret20": -16.31,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 10.05,
-          "priceDate": "2026-12-22"
+          "currentPrice": 9.98,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-02",
@@ -1902,8 +1956,8 @@
           "ret5Days": 5,
           "ret20": -12.65,
           "tag": "🔥 短中線雙強",
-          "currentPrice": 13.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 14.35,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-02",
@@ -1917,7 +1971,7 @@
           "ret20": -0.22,
           "tag": "🛡️ 溫和穩健",
           "currentPrice": 20.95,
-          "priceDate": "2026-12-22"
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-01",
@@ -1930,8 +1984,8 @@
           "ret5Days": 5,
           "ret20": -2.51,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 62.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 61.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-01",
@@ -1944,8 +1998,8 @@
           "ret5Days": 5,
           "ret20": -7.99,
           "tag": "🛡️ 溫和穩健",
-          "currentPrice": 5.94,
-          "priceDate": "2026-12-22"
+          "currentPrice": 5.92,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-10-01",
@@ -1958,8 +2012,8 @@
           "ret5Days": 5,
           "ret20": -4.5,
           "tag": "⚠️ 震盪拉回",
-          "currentPrice": 9.59,
-          "priceDate": "2026-12-22"
+          "currentPrice": 9.5,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -1969,14 +2023,14 @@
       "icon": "🟠",
       "color": "#c2410c",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": -298,
-        "nextPts": -298,
-        "weekPts": -55,
-        "monthPts": 2852,
-        "note": "資料日 2026-12-22 收 38,667；內部大盤資料庫模型：次日上漲機率 34%（偏空），5日 58%（中性）、20日 89%（偏多）。近60日方向命中 67%，信心不足時僅供參考。"
+        "targetDate": "2026-12-24",
+        "dayPts": 294,
+        "nextPts": 294,
+        "weekPts": 679,
+        "monthPts": 2263,
+        "note": "資料日 2026-12-23 收 37,271；內部大盤資料庫模型：次日上漲機率 70%（偏多），5日 67%（偏多）、20日 85%（偏多）。近60日方向命中 67%，信心不足時僅供參考。"
       },
       "top3Today": [
         {
@@ -1988,8 +2042,8 @@
           "stop": "118",
           "horizonTag": "🏦 適合長期(月/20日)",
           "reason": "N4 籌碼條件入選：外資持股 21.4%（前16%）；法人一個月累計買超 +1.57%（前4%）；融資使用 0.03%（偏低）；注意：融資危險。回測短線扣成本為負，建議持有約20日。",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
@@ -2000,8 +2054,8 @@
           "stop": "161",
           "horizonTag": "🏦 適合長期(月/20日)",
           "reason": "N4 籌碼條件入選：外資持股 19.3%（前18%）；法人一個月累計買超 +1.45%（前5%）；融資使用 0.04%（偏低）。回測短線扣成本為負，建議持有約20日。",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
@@ -2012,15 +2066,15 @@
           "stop": "84.5",
           "horizonTag": "🏦 適合長期(月/20日)",
           "reason": "N4 籌碼條件入選：外資持股 20.2%（前18%）；法人一個月累計買超 +13.10%（前0%）；融資使用 0.66%（偏低）；注意：融資水位高、融資危險。回測短線扣成本為負，建議持有約20日。",
-          "currentPrice": 92.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 92.8,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 59.1,
-        "maeDay": 1037.6,
-        "hitRateWeek": 50.0,
-        "hitRateMonth": 28.6
+        "hitRateDay": 60.9,
+        "maeDay": 1040.2,
+        "hitRateWeek": 52.6,
+        "hitRateMonth": 25.0
       },
       "mktHistory": [
         {
@@ -2116,7 +2170,7 @@
           "predWeek": 188.0,
           "actualWeek": 3056.6,
           "predMonth": 2350.0,
-          "actualMonth": null,
+          "actualMonth": -924.3,
           "hitDay": true
         },
         {
@@ -2246,7 +2300,7 @@
           "predNext": 568.0,
           "actualNext": 1400.7,
           "predWeek": 650.0,
-          "actualWeek": null,
+          "actualWeek": 404.6,
           "predMonth": 1394.0,
           "actualMonth": null,
           "hitDay": true
@@ -2286,22 +2340,76 @@
           "predMonth": 2164.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -298.0,
+          "actualDay": -1396.4,
+          "predNext": -298.0,
+          "actualNext": -1396.4,
+          "predWeek": -55.0,
+          "actualWeek": null,
+          "predMonth": 2852.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "3045",
+          "name": "台灣大",
+          "retDay": -0.79,
+          "retNext": null,
+          "ret5": -0.79,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "2412",
+          "name": "中華電",
+          "retDay": -1.74,
+          "retNext": null,
+          "ret5": -1.74,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "2535",
+          "name": "達欣工",
+          "retDay": 0.76,
+          "retNext": null,
+          "ret5": 0.76,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 92.8,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "3045",
           "name": "台灣大",
           "retDay": -0.78,
-          "retNext": null,
-          "ret5": -0.78,
-          "ret5Days": 1,
+          "retNext": -1.57,
+          "ret5": -1.57,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -2309,13 +2417,13 @@
           "code": "2412",
           "name": "中華電",
           "retDay": 0.0,
-          "retNext": null,
-          "ret5": 0.0,
-          "ret5Days": 1,
+          "retNext": -1.74,
+          "ret5": -1.74,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -2323,13 +2431,13 @@
           "code": "1476",
           "name": "儒鴻",
           "retDay": 1.54,
-          "retNext": null,
-          "ret5": 1.54,
-          "ret5Days": 1,
+          "retNext": -1.02,
+          "ret5": -1.02,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -2338,12 +2446,12 @@
           "name": "台灣大",
           "retDay": -0.78,
           "retNext": -1.56,
-          "ret5": -1.56,
-          "ret5Days": 2,
+          "ret5": -2.33,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -2352,12 +2460,12 @@
           "name": "中華電",
           "retDay": 0.0,
           "retNext": 0.0,
-          "ret5": 0.0,
-          "ret5Days": 2,
+          "ret5": -1.74,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -2366,12 +2474,12 @@
           "name": "儒鴻",
           "retDay": 0.0,
           "retNext": 1.54,
-          "ret5": 1.54,
-          "ret5Days": 2,
+          "ret5": -1.02,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -2380,12 +2488,12 @@
           "name": "台灣大",
           "retDay": 1.18,
           "retNext": 0.39,
-          "ret5": -0.39,
-          "ret5Days": 3,
+          "ret5": -1.18,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -2394,12 +2502,12 @@
           "name": "中華電",
           "retDay": 0.88,
           "retNext": 0.88,
-          "ret5": 0.88,
-          "ret5Days": 3,
+          "ret5": -0.88,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -2408,12 +2516,12 @@
           "name": "聚陽",
           "retDay": 0.84,
           "retNext": -1.85,
-          "ret5": 0.17,
-          "ret5Days": 3,
+          "ret5": -2.35,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -2422,12 +2530,12 @@
           "name": "台灣大",
           "retDay": -1.93,
           "retNext": -0.77,
-          "ret5": -2.32,
-          "ret5Days": 4,
+          "ret5": -3.09,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -2436,12 +2544,12 @@
           "name": "中華電",
           "retDay": -1.44,
           "retNext": -0.58,
-          "ret5": -0.58,
-          "ret5Days": 4,
+          "ret5": -2.31,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -2450,12 +2558,12 @@
           "name": "儒鴻",
           "retDay": 2.59,
           "retNext": 1.03,
-          "ret5": 2.59,
-          "ret5Days": 4,
+          "ret5": 0.0,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -2468,8 +2576,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -2482,8 +2590,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -2496,8 +2604,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -2510,8 +2618,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -2524,8 +2632,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -2538,8 +2646,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -2552,8 +2660,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -2566,8 +2674,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -2580,8 +2688,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -2594,8 +2702,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -2608,8 +2716,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -2622,8 +2730,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -2636,8 +2744,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -2650,8 +2758,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -2664,8 +2772,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -2678,8 +2786,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -2692,8 +2800,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -2706,8 +2814,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -2720,8 +2828,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 1545.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1395.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -2734,8 +2842,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -2748,8 +2856,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 58.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -2762,8 +2870,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -2776,8 +2884,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -2790,8 +2898,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -2804,8 +2912,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -2818,8 +2926,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -2832,8 +2940,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -2846,8 +2954,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 55.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 55.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -2860,8 +2968,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 58.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -2874,8 +2982,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -2886,10 +2994,10 @@
           "retNext": -1.02,
           "ret5": -3.68,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": -2.16,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -2900,10 +3008,10 @@
           "retNext": 0.0,
           "ret5": 2.91,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": -12.37,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 58.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -2914,10 +3022,10 @@
           "retNext": -0.5,
           "ret5": 0.75,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 14.45,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -2930,8 +3038,8 @@
           "ret5Days": 5,
           "ret20": -4.93,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -2944,8 +3052,8 @@
           "ret5Days": 5,
           "ret20": -23.27,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 42.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 42.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -2958,8 +3066,8 @@
           "ret5Days": 5,
           "ret20": -17.09,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 33.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 32.65,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -2972,8 +3080,8 @@
           "ret5Days": 5,
           "ret20": 2.52,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -2986,8 +3094,8 @@
           "ret5Days": 5,
           "ret20": 7.81,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -3000,8 +3108,8 @@
           "ret5Days": 5,
           "ret20": -13.32,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 55.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 55.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-23",
@@ -3014,8 +3122,8 @@
           "ret5Days": 5,
           "ret20": 1.41,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-23",
@@ -3028,8 +3136,8 @@
           "ret5Days": 5,
           "ret20": 2.93,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-23",
@@ -3042,8 +3150,8 @@
           "ret5Days": 5,
           "ret20": -22.35,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 55.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 55.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -3056,8 +3164,8 @@
           "ret5Days": 5,
           "ret20": -2.36,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 769.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 766.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -3070,8 +3178,8 @@
           "ret5Days": 5,
           "ret20": -6.65,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -3084,8 +3192,8 @@
           "ret5Days": 5,
           "ret20": -2.92,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -3098,8 +3206,8 @@
           "ret5Days": 5,
           "ret20": -4.54,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -3112,8 +3220,8 @@
           "ret5Days": 5,
           "ret20": -1.78,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -3126,8 +3234,8 @@
           "ret5Days": 5,
           "ret20": -25.61,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 55.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 55.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-18",
@@ -3140,8 +3248,8 @@
           "ret5Days": 5,
           "ret20": -1.01,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-18",
@@ -3154,8 +3262,8 @@
           "ret5Days": 5,
           "ret20": -28.65,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 55.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 55.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-18",
@@ -3168,8 +3276,8 @@
           "ret5Days": 5,
           "ret20": -9.88,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -3182,8 +3290,8 @@
           "ret5Days": 5,
           "ret20": -4.49,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 50.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 49.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -3196,8 +3304,8 @@
           "ret5Days": 5,
           "ret20": 0.13,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -3210,8 +3318,8 @@
           "ret5Days": 5,
           "ret20": -27.57,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 55.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 55.2,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -3221,58 +3329,58 @@
       "icon": "🎨",
       "color": "#7e22ce",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": -240,
-        "nextPts": -120,
-        "weekPts": -500,
-        "monthPts": 400,
-        "note": "大盤前日大跌853點且TSM ADR跌3.05%、美元兌台幣回升至33.108，開盤權值股壓力仍在。外資現貨轉賣158.11億、期貨空方比率0.9659、期指均值分數降至-434.06，VIX升至37.42顯示避險未退；惟期現貨價差仍為284.51且融資僅小增32.74億，短線急跌後跌幅可望收斂，中期先震盪整理再伺機反彈。"
+        "targetDate": "2026-12-24",
+        "dayPts": 165,
+        "nextPts": 110,
+        "weekPts": 320,
+        "monthPts": 650,
+        "note": "12/23大盤重挫1396點、漲跌家數比僅0.1835且VIX升至39.14，短線恐慌已擴大；惟外資現貨轉買104.37億、期貨空單金額由8487億降至7845億、期指均值分數由-434回升至688.74，融資亦大減410.3億，具跌深反彈條件。惟期現價差由284.51收斂至119.87、外資期貨空方比率仍94.27%，反彈幅度宜保守看待。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "2609",
-          "name": "陽明",
-          "entry": "59.8～60.8",
-          "target": "64.5",
-          "stop": "57.8",
+          "code": "2382",
+          "name": "廣達",
+          "entry": "284～289",
+          "target": "305",
+          "stop": "278",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "收盤60.8元，法人買超3783張且連買5日，外資與投信同步買超，籌碼弱換強；本益比7.58倍、合理價63.66元，財務分數85、營收年增66.5%，量比0.87未過熱。主要風險為航運報價波動及大盤續跌拖累低Beta防禦性。",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "reason": "大盤重挫日逆勢漲1.05%收289.5元，法人買超7940張、投信買超15450張且連買12日，籌碼弱換強、量比1.57；PE 11.3低於10年均值17.1，營收年增91.9%。風險為外資單日賣超7004張及大盤VIX 39.14高波動，須守停損。",
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
-          "code": "2385",
-          "name": "群光",
-          "entry": "94.5～96.4",
-          "target": "102",
-          "stop": "91",
-          "horizonTag": "🏦 適合長期(月/20日)",
-          "reason": "收盤96.4元，法人連買8日、買超171張，融資退且融資分位僅0.016，籌碼相對乾淨；本益比11.9倍接近10年均值12.2倍，合理價123.96元折價22.2%，Beta僅0.3適合震盪盤。主要風險為營收年減21.6%及量能不足使上攻速度偏慢。",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "code": "2609",
+          "name": "陽明",
+          "entry": "59～60",
+          "target": "63.5",
+          "stop": "57.3",
+          "horizonTag": "📈 適合中期(週/5日)",
+          "reason": "收60.2元僅跌0.99%相對抗跌，法人買超3066張、投信買超2452張且連買6日，籌碼弱換強；PE 7.51、合理價63.66元仍有5.4%折價，財務分數85、營收年增66.5%。風險為航運景氣與外資買盤延續性，跌破停損應退出。",
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
-          "code": "6669",
-          "name": "緯穎",
-          "entry": "1580～1625",
-          "target": "1760",
-          "stop": "1510",
-          "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "收盤1625元，投信買超3739張抵銷外資賣壓，法人連買6日且籌碼弱換強、融資大退；本益比13.7倍低於10年均值22.3倍，合理價2455.92元折價33.8%，營收年增77.1%。主要風險為外資仍賣超3195張及股價波動大，須嚴守停損。",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "code": "2385",
+          "name": "群光",
+          "entry": "94～95.8",
+          "target": "101.5",
+          "stop": "91.5",
+          "horizonTag": "🏦 適合長期(月/20日)",
+          "reason": "收95.9元僅跌0.52%，法人買超597張、外資買超702張且連買9日，籌碼弱換強、融資小退；PE 11.8貼近10年均值12.2，合理價123.96元、折價22.6%具估值支撐。風險為營收年減21.6%及量能僅約平常水準，反彈需待量能回升。",
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 66.7,
-        "maeDay": 984.0,
-        "hitRateWeek": 55.6,
-        "hitRateMonth": 66.7
+        "hitRateDay": 68.2,
+        "maeDay": 991.9,
+        "hitRateWeek": 57.9,
+        "hitRateMonth": 57.1
       },
       "mktHistory": [
         {
@@ -3356,7 +3464,7 @@
           "predWeek": 600.0,
           "actualWeek": 3056.6,
           "predMonth": 800.0,
-          "actualMonth": null,
+          "actualMonth": -924.3,
           "hitDay": true
         },
         {
@@ -3498,7 +3606,7 @@
           "predNext": 450.0,
           "actualNext": 1400.7,
           "predWeek": 600.0,
-          "actualWeek": null,
+          "actualWeek": 404.6,
           "predMonth": 300.0,
           "actualMonth": null,
           "hitDay": true
@@ -3526,22 +3634,76 @@
           "predMonth": 300.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -240.0,
+          "actualDay": -1396.4,
+          "predNext": -120.0,
+          "actualNext": -1396.4,
+          "predWeek": -500.0,
+          "actualWeek": null,
+          "predMonth": 400.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": -0.99,
+          "retNext": null,
+          "ret5": -0.99,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "2385",
+          "name": "群光",
+          "retDay": -0.52,
+          "retNext": null,
+          "ret5": -0.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "6669",
+          "name": "緯穎",
+          "retDay": -4.92,
+          "retNext": null,
+          "ret5": -4.92,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "5871",
           "name": "中租-KY",
           "retDay": -0.73,
-          "retNext": null,
-          "ret5": -0.73,
-          "ret5Days": 1,
+          "retNext": -2.4,
+          "ret5": -2.4,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 95.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 93.4,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -3549,13 +3711,13 @@
           "code": "5388",
           "name": "中磊",
           "retDay": 9.91,
-          "retNext": null,
-          "ret5": 9.91,
-          "ret5Days": 1,
+          "retNext": 20.28,
+          "ret5": 20.28,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -3563,13 +3725,13 @@
           "code": "2324",
           "name": "仁寶",
           "retDay": -0.39,
-          "retNext": null,
-          "ret5": -0.39,
-          "ret5Days": 1,
+          "retNext": 0.19,
+          "ret5": 0.19,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 25.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 25.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -3578,12 +3740,12 @@
           "name": "中磊",
           "retDay": 9.99,
           "retNext": 20.88,
-          "ret5": 20.88,
-          "ret5Days": 2,
+          "ret5": 32.3,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -3592,12 +3754,12 @@
           "name": "仁寶",
           "retDay": 3.19,
           "retNext": 2.79,
-          "ret5": 2.79,
-          "ret5Days": 2,
+          "ret5": 3.39,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 25.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 25.95,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -3606,12 +3768,12 @@
           "name": "中租-KY",
           "retDay": 1.38,
           "retNext": 0.64,
-          "ret5": 0.64,
-          "ret5Days": 2,
+          "ret5": -1.06,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 95.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 93.4,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -3620,12 +3782,12 @@
           "name": "中磊",
           "retDay": 2.97,
           "retNext": 4.05,
-          "ret5": 25.78,
-          "ret5Days": 4,
+          "ret5": 37.65,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -3634,12 +3796,12 @@
           "name": "凌航",
           "retDay": 3.37,
           "retNext": 0.96,
-          "ret5": 4.33,
-          "ret5Days": 4,
+          "ret5": -0.48,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 108.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 103.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -3649,11 +3811,11 @@
           "retDay": 3.04,
           "retNext": 4.47,
           "ret5": 5.37,
-          "ret5Days": 4,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
           "currentPrice": 294.5,
-          "priceDate": "2026-12-22"
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -3666,8 +3828,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -3680,8 +3842,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 209.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 209.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -3694,8 +3856,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 56.7,
-          "priceDate": "2026-12-22"
+          "currentPrice": 54.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -3708,8 +3870,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -3722,8 +3884,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -3737,7 +3899,7 @@
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
           "currentPrice": 294.5,
-          "priceDate": "2026-12-22"
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-10",
@@ -3750,8 +3912,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-10",
@@ -3764,8 +3926,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-10",
@@ -3778,8 +3940,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -3792,8 +3954,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -3806,8 +3968,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -3820,8 +3982,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -3834,8 +3996,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -3848,8 +4010,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -3862,8 +4024,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -3876,8 +4038,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -3890,8 +4052,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -3904,8 +4066,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 108.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 103.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -3918,8 +4080,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -3932,8 +4094,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -3946,8 +4108,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 108.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 103.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -3960,8 +4122,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -3974,8 +4136,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -3988,8 +4150,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -4002,8 +4164,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -4016,8 +4178,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -4030,8 +4192,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -4044,8 +4206,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -4058,8 +4220,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 196.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 189.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -4072,8 +4234,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -4086,8 +4248,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -4100,8 +4262,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -4114,8 +4276,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 196.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 189.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -4126,10 +4288,10 @@
           "retNext": 5.38,
           "ret5": 11.66,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 30.27,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -4140,10 +4302,10 @@
           "retNext": 3.65,
           "ret5": 4.1,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 55.02,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -4154,10 +4316,10 @@
           "retNext": 6.13,
           "ret5": 7.98,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 15.95,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 196.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 189.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -4170,8 +4332,8 @@
           "ret5Days": 5,
           "ret20": 32.44,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -4184,8 +4346,8 @@
           "ret5Days": 5,
           "ret20": 30.53,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -4198,8 +4360,8 @@
           "ret5Days": 5,
           "ret20": 18.07,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 196.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 189.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -4212,8 +4374,8 @@
           "ret5Days": 5,
           "ret20": 31.83,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -4226,8 +4388,8 @@
           "ret5Days": 5,
           "ret20": 9.05,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 248.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 239.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -4240,8 +4402,8 @@
           "ret5Days": 5,
           "ret20": 15.12,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 196.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 189.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -4254,8 +4416,8 @@
           "ret5Days": 5,
           "ret20": 32.81,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -4268,8 +4430,8 @@
           "ret5Days": 5,
           "ret20": 3.79,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 196.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 189.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -4282,8 +4444,8 @@
           "ret5Days": 5,
           "ret20": 6.56,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -4296,8 +4458,8 @@
           "ret5Days": 5,
           "ret20": 23.21,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -4310,8 +4472,8 @@
           "ret5Days": 5,
           "ret20": 3.06,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -4324,8 +4486,8 @@
           "ret5Days": 5,
           "ret20": -8.42,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 199.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 196.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-17",
@@ -4338,8 +4500,8 @@
           "ret5Days": 5,
           "ret20": 19.15,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-17",
@@ -4352,8 +4514,8 @@
           "ret5Days": 5,
           "ret20": 4.5,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-17",
@@ -4366,8 +4528,8 @@
           "ret5Days": 5,
           "ret20": -9.56,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 199.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 196.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -4380,8 +4542,8 @@
           "ret5Days": 5,
           "ret20": 18.63,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -4394,8 +4556,8 @@
           "ret5Days": 5,
           "ret20": -15.24,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 199.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 196.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -4408,8 +4570,8 @@
           "ret5Days": 5,
           "ret20": -2.4,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -4438,8 +4600,8 @@
           "stop": "57.6",
           "horizonTag": "📈 適合中期(週/5日)",
           "reason": "外資買超1161張、投信買超2630張，法人連買5日，核心強手增加0.24個百分點，弱手減少0.20個百分點，六階段為吸籌。營收年增66.5%，營益率32.9%，年估ROE達22.1%，財報評分85分且季增26分。月β僅0.43，具相對抗跌條件。混和合理價63.66元與市價接近，但本益比高於歷史均值，等待回測5日線及60日線附近，突破61.3元前高後看63.5元。",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
@@ -4450,8 +4612,8 @@
           "stop": "380",
           "horizonTag": "🏦 適合長期(月/20日)",
           "reason": "三大法人同步買超合計357張，法人及投信均連買8日，核心強手增加1.62個百分點，弱手減少0.26個百分點，六階段為吸籌。營收年增20.7%、月增2.61%，營益率20.7%，年估ROE達23.3%，本益比16.2倍低於歷史平均24倍。月β為0.30，適合高波動市場低接。混和合理價410.64元僅供估值參考，考量量能僅為20日均量的61%，等待回測前低及短均線，突破405.5元後以418元為波段目標。",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
@@ -4462,15 +4624,15 @@
           "stop": "86.3",
           "horizonTag": "📈 適合中期(週/5日)",
           "reason": "法人連買16日、外資連買10日，最新外資買超542張，核心強手及強手分別增加1.13、0.83個百分點，弱手減少1.12個百分點。營收年增13.7%，毛利率57.5%，營益率30.9%，年估ROE達28.7%，本益比13.5倍低於歷史平均16.8倍。月β僅0.19，具防禦性。混和合理價88.83元接近5日線，可作低接參考。因營收月減25.2%、K值89.2且融資百分位82%，避免追高，突破90.5元年高後看93.5元。",
-          "currentPrice": 90.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 62.5,
-        "maeDay": 1059.8,
-        "hitRateWeek": 8.3,
-        "hitRateMonth": 66.7
+        "hitRateDay": 64.7,
+        "maeDay": 1052.0,
+        "hitRateWeek": 15.4,
+        "hitRateMonth": 75.0
       },
       "mktHistory": [
         {
@@ -4518,7 +4680,7 @@
           "predWeek": -780.0,
           "actualWeek": 3056.6,
           "predMonth": -2250.0,
-          "actualMonth": null,
+          "actualMonth": -924.3,
           "hitDay": false
         },
         {
@@ -4624,7 +4786,7 @@
           "predNext": -165.0,
           "actualNext": 1400.7,
           "predWeek": 620.0,
-          "actualWeek": null,
+          "actualWeek": 404.6,
           "predMonth": -380.0,
           "actualMonth": null,
           "hitDay": true
@@ -4664,22 +4826,76 @@
           "predMonth": 780.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -468.0,
+          "actualDay": -1396.4,
+          "predNext": 215.0,
+          "actualNext": -1396.4,
+          "predWeek": -320.0,
+          "actualWeek": null,
+          "predMonth": 580.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": -0.99,
+          "retNext": null,
+          "ret5": -0.99,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "1476",
+          "name": "儒鴻",
+          "retDay": -2.52,
+          "retNext": null,
+          "ret5": -2.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "4105",
+          "name": "東洋",
+          "retDay": 2.0,
+          "retNext": null,
+          "ret5": 2.0,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 91.9,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "2609",
           "name": "陽明",
           "retDay": 0.83,
-          "retNext": null,
-          "ret5": 0.83,
-          "ret5Days": 1,
+          "retNext": -0.17,
+          "ret5": -0.17,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -4687,13 +4903,13 @@
           "code": "3293",
           "name": "鈊象",
           "retDay": -1.31,
-          "retNext": null,
-          "ret5": -1.31,
-          "ret5Days": 1,
+          "retNext": -3.22,
+          "ret5": -3.22,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 828.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 812.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -4701,13 +4917,13 @@
           "code": "3227",
           "name": "原相",
           "retDay": 0.72,
-          "retNext": null,
-          "ret5": 0.72,
-          "ret5Days": 1,
+          "retNext": -0.96,
+          "ret5": -0.96,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 209.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 206.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -4716,12 +4932,12 @@
           "name": "儒鴻",
           "retDay": 0.0,
           "retNext": 1.54,
-          "ret5": 1.54,
-          "ret5Days": 2,
+          "ret5": -1.02,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -4730,12 +4946,12 @@
           "name": "鈊象",
           "retDay": 2.69,
           "retNext": 1.35,
-          "ret5": 1.35,
-          "ret5Days": 2,
+          "ret5": -0.61,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 828.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 812.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -4744,12 +4960,12 @@
           "name": "中磊",
           "retDay": 9.99,
           "retNext": 20.88,
-          "ret5": 20.88,
-          "ret5Days": 2,
+          "ret5": 32.3,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -4758,12 +4974,12 @@
           "name": "廣達",
           "retDay": 3.88,
           "retNext": 5.55,
-          "ret5": 5.91,
-          "ret5Days": 3,
+          "ret5": 7.02,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -4772,12 +4988,12 @@
           "name": "大成鋼",
           "retDay": -0.32,
           "retNext": -0.53,
-          "ret5": -0.11,
-          "ret5Days": 3,
+          "ret5": -0.85,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 47.25,
-          "priceDate": "2026-12-22"
+          "currentPrice": 46.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -4786,12 +5002,12 @@
           "name": "和泰車",
           "retDay": 0.36,
           "retNext": 1.44,
-          "ret5": 2.52,
-          "ret5Days": 3,
+          "ret5": 1.62,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 569.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 564.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -4800,12 +5016,12 @@
           "name": "原相",
           "retDay": 0.53,
           "retNext": 1.33,
-          "ret5": 11.14,
-          "ret5Days": 4,
+          "ret5": 9.28,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 209.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 206.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -4814,12 +5030,12 @@
           "name": "威剛",
           "retDay": 7.75,
           "retNext": 9.47,
-          "ret5": 17.73,
-          "ret5Days": 4,
+          "ret5": 16.35,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 342.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 338.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -4828,12 +5044,12 @@
           "name": "儒鴻",
           "retDay": 2.59,
           "retNext": 1.03,
-          "ret5": 2.59,
-          "ret5Days": 4,
+          "ret5": 0.0,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -4846,8 +5062,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -4860,8 +5076,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -4874,8 +5090,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 38.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -4888,8 +5104,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 52.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 52.4,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -4902,8 +5118,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 148.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 143.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -4916,8 +5132,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 38.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -4930,8 +5146,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -4944,8 +5160,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -4958,8 +5174,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 38.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -4972,8 +5188,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -4986,8 +5202,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -5000,8 +5216,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -5014,8 +5230,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 828.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 812.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -5028,8 +5244,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 148.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 143.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -5042,8 +5258,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 104.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 100.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -5056,8 +5272,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 828.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 812.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -5070,8 +5286,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 215.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 210.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -5084,8 +5300,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 1600.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1560.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -5098,8 +5314,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -5112,8 +5328,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -5126,8 +5342,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 287.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -5140,8 +5356,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -5154,8 +5370,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 209.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 206.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -5168,8 +5384,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 828.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 812.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -5180,10 +5396,10 @@
           "retNext": 0.14,
           "ret5": 4.48,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 4.88,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -5194,10 +5410,10 @@
           "retNext": -1.82,
           "ret5": -0.68,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": -4.32,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 21.55,
-          "priceDate": "2026-12-22"
+          "currentPrice": 21.05,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -5208,10 +5424,10 @@
           "retNext": 3.05,
           "ret5": 11.62,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 12.38,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 58.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 59.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -5224,8 +5440,8 @@
           "ret5Days": 5,
           "ret20": -4.22,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 21.55,
-          "priceDate": "2026-12-22"
+          "currentPrice": 21.05,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -5238,8 +5454,8 @@
           "ret5Days": 5,
           "ret20": 7.02,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -5252,8 +5468,8 @@
           "ret5Days": 5,
           "ret20": 1.15,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 52.6,
-          "priceDate": "2026-12-22"
+          "currentPrice": 52.4,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -5266,8 +5482,8 @@
           "ret5Days": 5,
           "ret20": 8.77,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -5280,8 +5496,8 @@
           "ret5Days": 5,
           "ret20": 11.13,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 828.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 812.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -5294,8 +5510,8 @@
           "ret5Days": 5,
           "ret20": 7.81,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -5308,8 +5524,8 @@
           "ret5Days": 5,
           "ret20": 2.12,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -5322,8 +5538,8 @@
           "ret5Days": 5,
           "ret20": -10.58,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 46.75,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -5336,8 +5552,8 @@
           "ret5Days": 5,
           "ret20": -15.61,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 42.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 42.7,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -5347,58 +5563,58 @@
       "icon": "⚫",
       "color": "#334155",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": -180,
-        "nextPts": -70,
-        "weekPts": 90,
-        "monthPts": 240,
-        "note": "12/22加權收38667.49點、重挫853.20點，台積電ADR收347.12、跌3.05%，期貨情緒均值轉-434.06、週視角-335，外資現貨賣超158.11億，短線承壓。惟外資期貨空單比仍達96.59%、空單金額自8859億降至8487.39億，期現價差仍為正284.51點，VIX 37.42高檔，殺低與軋空並存，故僅小幅下修當日並保守看待週月。"
+        "targetDate": "2026-12-24",
+        "dayPts": 150,
+        "nextPts": 90,
+        "weekPts": 260,
+        "monthPts": 420,
+        "note": "12/23加權收37271.13點、重挫1396.36點並收近低檔，VIX升至39.14、上漲家數比僅0.1835，短線超賣但趨勢未轉。期貨情緒均值由-434.06翻正至688.74、週觀點695.5，外資期貨空單自8487.39億降至7845.52億，惟多空比仍僅5.73%對94.27%，台積電ADR漲0.75%、融資餘額再減410.3億。高波動下只看待有限度技術反彈，並下修自身歷史正偏，不追單邊。"
       },
       "top3Today": [
         {
           "rank": 1,
           "code": "6669",
           "name": "緯穎",
-          "entry": "1595～1625",
-          "target": "1705",
-          "stop": "1545",
+          "entry": "1508～1542",
+          "target": "1635",
+          "stop": "1455",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "籌碼弱換強，法人連6日買超、投信單日買超3739張；本益比13.7倍低於十年均22.3倍，合理價折價33.8%，收1625距月高1785，量能比1.31僅放量。風險是外資仍賣超3195張、毛利率僅8.9%且財務分數40，大盤續弱將連動，故低接並嚴守停損。",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "reason": "收1545自高檔回測，法人連7日買超、投信買超3435張，籌碼弱換強；合理價折價37.1%、本益比13.0倍低於10年22.3倍，營收年增77.1%，成交103億流動性足。風險是外資賣超2473張、5日已漲9.85%且貝塔1.3，大盤若續殺易觸停損。",
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
           "code": "2609",
           "name": "陽明",
-          "entry": "59.5～60.8",
+          "entry": "59.4～60.4",
           "target": "63.5",
-          "stop": "57.8",
+          "stop": "57.2",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "籌碼弱換強，法人連5日買超、單日淨買3783張（投信2630、外資1161）；合理價折價4.5%貼近合理，財務分數85、營收年增66.5%，量能比0.87、beta 0.43。風險是本益比7.58倍高於十年均3.98倍且收盤貼近月高61.3，航運景氣轉弱易回吐。",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "reason": "收60.2，法人連6日買超3066張（投信2452張、外資729張），籌碼弱換強，量能正常未爆量。合理價折價5.4%貼近合理、本益比7.51、財務分數85、營收年增66.5%，貝塔0.42可降低波動盤追價風險。主要風險為運價反轉及外資期貨空單仍高壓抑風險資產。",
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
           "code": "2385",
           "name": "群光",
-          "entry": "95.2～96.4",
-          "target": "100.5",
-          "stop": "93.2",
+          "entry": "94.6～96.0",
+          "target": "101.5",
+          "stop": "91.8",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "籌碼弱換強且法人連8日買超、單日淨買171張；合理價折價22.2%，本益比11.9倍貼近十年均12.2倍，收96.4收在日低、beta僅0.3、量能比0.9未過熱。風險是營收年減21.6%、成交僅1.64億流動性偏弱，反彈若量能不繼宜停損。",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "reason": "收95.9，法人連9日買超597張、外資買超702張，籌碼弱換強，5日僅漲0.54%且量能正常，未追爆量。合理價折價22.6%、本益比11.8倍貼近10年12.2倍，貝塔0.25具防禦。風險是營收年減21.6%、成交僅1.98億，流動性偏弱。",
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 45.8,
-        "maeDay": 1089.2,
-        "hitRateWeek": 25.0,
-        "hitRateMonth": 28.6
+        "hitRateDay": 48.0,
+        "maeDay": 1094.3,
+        "hitRateWeek": 28.6,
+        "hitRateMonth": 25.0
       },
       "mktHistory": [
         {
@@ -5494,7 +5710,7 @@
           "predWeek": -22.0,
           "actualWeek": 3056.6,
           "predMonth": 65.0,
-          "actualMonth": null,
+          "actualMonth": -924.3,
           "hitDay": true
         },
         {
@@ -5648,7 +5864,7 @@
           "predNext": -143.0,
           "actualNext": 1400.7,
           "predWeek": 677.0,
-          "actualWeek": null,
+          "actualWeek": 404.6,
           "predMonth": 855.0,
           "actualMonth": null,
           "hitDay": true
@@ -5688,22 +5904,76 @@
           "predMonth": 316.0,
           "actualMonth": null,
           "hitDay": true
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -180.0,
+          "actualDay": -1396.4,
+          "predNext": -70.0,
+          "actualNext": -1396.4,
+          "predWeek": 90.0,
+          "actualWeek": null,
+          "predMonth": 240.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "6669",
+          "name": "緯穎",
+          "retDay": -4.92,
+          "retNext": null,
+          "ret5": -4.92,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": -0.99,
+          "retNext": null,
+          "ret5": -0.99,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "2385",
+          "name": "群光",
+          "retDay": -0.52,
+          "retNext": null,
+          "ret5": -0.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "2330",
           "name": "台積電",
           "retDay": -2.28,
-          "retNext": null,
-          "ret5": -2.28,
-          "ret5Days": 1,
+          "retNext": -5.92,
+          "ret5": -5.92,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 2145.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 2065.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -5711,13 +5981,13 @@
           "code": "3037",
           "name": "欣興",
           "retDay": -9.98,
-          "retNext": null,
-          "ret5": -9.98,
-          "ret5Days": 1,
+          "retNext": -18.28,
+          "ret5": -18.28,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 586.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 532.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -5725,13 +5995,13 @@
           "code": "4966",
           "name": "譜瑞-KY",
           "retDay": 5.2,
-          "retNext": null,
-          "ret5": 5.2,
-          "ret5Days": 1,
+          "retNext": 1.56,
+          "ret5": 1.56,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 404.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 390.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -5740,12 +6010,12 @@
           "name": "台達電",
           "retDay": 5.71,
           "retNext": 0.95,
-          "ret5": 0.95,
-          "ret5Days": 2,
+          "ret5": -5.71,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 1060.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 990.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -5754,12 +6024,12 @@
           "name": "中租-KY",
           "retDay": 1.38,
           "retNext": 0.64,
-          "ret5": 0.64,
-          "ret5Days": 2,
+          "ret5": -1.06,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 95.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 93.4,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -5768,12 +6038,12 @@
           "name": "台光電",
           "retDay": -1.46,
           "retNext": -10.32,
-          "ret5": -10.32,
-          "ret5Days": 2,
+          "ret5": -18.25,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 3390.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 3090.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -5782,12 +6052,12 @@
           "name": "鴻海",
           "retDay": 3.01,
           "retNext": 5.56,
-          "ret5": 4.4,
-          "ret5Days": 3,
+          "ret5": 1.62,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -5796,12 +6066,12 @@
           "name": "長榮",
           "retDay": -0.2,
           "retNext": 3.97,
-          "ret5": 2.98,
-          "ret5Days": 3,
+          "ret5": 1.79,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-18",
@@ -5810,12 +6080,12 @@
           "name": "元太",
           "retDay": 2.23,
           "retNext": 8.55,
-          "ret5": 10.04,
-          "ret5Days": 3,
+          "ret5": 6.32,
+          "ret5Days": 4,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 148.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 143.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -5824,12 +6094,12 @@
           "name": "群光",
           "retDay": 0.21,
           "retNext": 0.85,
-          "ret5": 2.77,
-          "ret5Days": 4,
+          "ret5": 2.24,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -5838,12 +6108,12 @@
           "name": "緯穎",
           "retDay": 3.99,
           "retNext": 6.31,
-          "ret5": 7.97,
-          "ret5Days": 4,
+          "ret5": 2.66,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-17",
@@ -5852,12 +6122,12 @@
           "name": "陽明",
           "retDay": 5.39,
           "retNext": 5.39,
-          "ret5": 9.16,
-          "ret5Days": 4,
+          "ret5": 8.08,
+          "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -5870,8 +6140,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 342.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 338.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -5884,8 +6154,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 148.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 143.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-16",
@@ -5898,8 +6168,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -5912,8 +6182,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -5926,8 +6196,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 355.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 372.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-15",
@@ -5940,8 +6210,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 193.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 190.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -5954,8 +6224,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -5968,8 +6238,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 342.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 338.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-14",
@@ -5982,8 +6252,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-11",
@@ -5996,8 +6266,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-11",
@@ -6010,8 +6280,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 102.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-11",
@@ -6024,8 +6294,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 38.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -6038,8 +6308,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -6052,8 +6322,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 102.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-09",
@@ -6066,8 +6336,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 38.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -6080,8 +6350,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -6094,8 +6364,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 102.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-08",
@@ -6108,8 +6378,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 38.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -6122,8 +6392,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 27.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 27.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -6136,8 +6406,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 38.1,
-          "priceDate": "2026-12-22"
+          "currentPrice": 37.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-04",
@@ -6150,8 +6420,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 68.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 67.4,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -6164,8 +6434,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 58.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 57.6,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -6178,8 +6448,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-03",
@@ -6192,8 +6462,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -6206,8 +6476,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 148.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 143.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -6220,8 +6490,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 342.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 338.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-02",
@@ -6234,8 +6504,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 172.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -6248,8 +6518,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 60.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 61.8,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -6262,8 +6532,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 45.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 45.55,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-01",
@@ -6276,8 +6546,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 21.55,
-          "priceDate": "2026-12-22"
+          "currentPrice": 21.05,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -6290,8 +6560,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 932.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 899.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -6304,8 +6574,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 60.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 60.2,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-30",
@@ -6318,8 +6588,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 73.7,
-          "priceDate": "2026-12-22"
+          "currentPrice": 75.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -6332,8 +6602,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 925.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 904.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -6346,8 +6616,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-27",
@@ -6360,8 +6630,8 @@
           "ret5Days": 5,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 287.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -6372,10 +6642,10 @@
           "retNext": -1.82,
           "ret5": -0.68,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": -4.32,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 21.55,
-          "priceDate": "2026-12-22"
+          "currentPrice": 21.05,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -6386,10 +6656,10 @@
           "retNext": 16.78,
           "ret5": 8.74,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": 8.04,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-26",
@@ -6400,10 +6670,10 @@
           "retNext": -1.02,
           "ret5": -3.68,
           "ret5Days": 5,
-          "ret20": null,
+          "ret20": -2.16,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 77.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 77.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -6416,8 +6686,8 @@
           "ret5Days": 5,
           "ret20": 0.97,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 259.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 256.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -6430,8 +6700,8 @@
           "ret5Days": 5,
           "ret20": -3.63,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 27.9,
-          "priceDate": "2026-12-22"
+          "currentPrice": 27.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-25",
@@ -6444,8 +6714,8 @@
           "ret5Days": 5,
           "ret20": -10.31,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 24.8,
-          "priceDate": "2026-12-22"
+          "currentPrice": 24.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -6458,8 +6728,8 @@
           "ret5Days": 5,
           "ret20": 31.83,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -6472,8 +6742,8 @@
           "ret5Days": 5,
           "ret20": 8.77,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 396.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 386.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-24",
@@ -6486,8 +6756,8 @@
           "ret5Days": 5,
           "ret20": 7.21,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-23",
@@ -6500,8 +6770,8 @@
           "ret5Days": 5,
           "ret20": 36.36,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-23",
@@ -6514,8 +6784,8 @@
           "ret5Days": 5,
           "ret20": 10.34,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 132.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 128.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-23",
@@ -6528,8 +6798,8 @@
           "ret5Days": 5,
           "ret20": 11.43,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 96.4,
-          "priceDate": "2026-12-22"
+          "currentPrice": 95.9,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -6542,8 +6812,8 @@
           "ret5Days": 5,
           "ret20": 5.18,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 303.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 315.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -6556,8 +6826,8 @@
           "ret5Days": 5,
           "ret20": 6.56,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-20",
@@ -6570,8 +6840,8 @@
           "ret5Days": 5,
           "ret20": -4.29,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 201.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 200.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -6584,8 +6854,8 @@
           "ret5Days": 5,
           "ret20": 0.0,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 303.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 315.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -6598,8 +6868,8 @@
           "ret5Days": 5,
           "ret20": 3.06,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-19",
@@ -6612,8 +6882,8 @@
           "ret5Days": 5,
           "ret20": -5.37,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 201.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 200.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-18",
@@ -6626,8 +6896,8 @@
           "ret5Days": 5,
           "ret20": 3.73,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 303.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 315.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-18",
@@ -6640,8 +6910,8 @@
           "ret5Days": 5,
           "ret20": 2.27,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-18",
@@ -6654,8 +6924,8 @@
           "ret5Days": 5,
           "ret20": -3.99,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 201.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 200.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -6668,8 +6938,8 @@
           "ret5Days": 5,
           "ret20": -20.42,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 246.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 236.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -6682,8 +6952,8 @@
           "ret5Days": 5,
           "ret20": -10.1,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 84.3,
-          "priceDate": "2026-12-22"
+          "currentPrice": 83.1,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-11-16",
@@ -6696,8 +6966,8 @@
           "ret5Days": 5,
           "ret20": -5.42,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -6707,56 +6977,56 @@
       "icon": "🔵",
       "color": "#0369a1",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": 80,
-        "nextPts": 80,
-        "weekPts": 250,
-        "monthPts": 500,
-        "note": "外資期貨未平倉空單比高達0.9659，但期現貨正價差284.51點，顯示短線超跌後或有回補動能；融資餘額僅增32.74億，散戶並未明顯追空；台積電ADR下跌3.05%仍構成權值股壓力，預估12/23指數反彈約80點，惟波動風險偏高。"
+        "targetDate": "2026-12-24",
+        "dayPts": 120,
+        "nextPts": 120,
+        "weekPts": 350,
+        "monthPts": 800,
+        "note": "外資12/23現貨買超104.37億，期貨空單回補（外資期貨多單增至476.72億，空單減至7845.52億），期貨均值分數轉正至688.74；台幣升值至33.044，TSM ADR漲0.75%，短線反彈可期。但VIX 39.14偏高，融資大減410.3億，市場恐慌，反彈後仍需謹慎。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "2451",
-          "name": "創見",
-          "entry": "282～287",
-          "target": "310",
-          "stop": "270",
-          "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "低本益比4.09、ROE 66.0%，營收年增93.4%，投信連10買，爆量紅K且籌碼弱換強；主要風險為融資退潮與記憶體報價波動。",
-          "currentPrice": 287.5,
-          "priceDate": "2026-12-22"
+          "code": "5388",
+          "name": "中磊",
+          "entry": "100～103",
+          "target": "115",
+          "stop": "95",
+          "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
+          "reason": "今日漲9.44%異常爆量，成交量達100928張，法人單日買超23365張（外資22087張），連續6日買超，籌碼弱轉強；營收年增55%，PE 19.5倍。風險：融資使用率14.4%增危險，短線過熱可能拉回。",
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
-          "code": "2344",
-          "name": "華邦電",
-          "entry": "102～106",
-          "target": "120",
-          "stop": "95",
+          "code": "3702",
+          "name": "大聯大",
+          "entry": "86～88",
+          "target": "95",
+          "stop": "82",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "記憶體復甦，本益比6.47、營收年增254.0%，外資買超10,355張、投信買超323張，法人同步偏多，技術面紅K上影顯示多方掌控；主要風險為短期漲多回檔與半導體盤勢連動。",
-          "currentPrice": 104.0,
-          "priceDate": "2026-12-22"
+          "reason": "今日漲2.1%爆量，法人買超5861張（連續11日買超），籌碼弱轉強，融資大退有利；PE僅5.44倍，營收年增87%，但月減1.51%。風險：溢價26.8%，營運動能放緩。",
+          "currentPrice": 87.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
-          "code": "6143",
-          "name": "振曜",
-          "entry": "68～72",
-          "target": "85",
-          "stop": "64",
-          "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "本益比9.82、公平價值折價19.7%，通信網路題材，爆量紅K且籌碼弱換強，5日報酬0.0221；主要風險為異常爆量後短線獲利了結。",
-          "currentPrice": 70.7,
-          "priceDate": "2026-12-22"
+          "code": "6669",
+          "name": "緯穎",
+          "entry": "1520～1550",
+          "target": "1700",
+          "stop": "1450",
+          "horizonTag": "🏦 適合長期(月/20日)",
+          "reason": "今日跌4.92%但放量，法人買超736張（連續7日買超），籌碼弱轉強，融資大退；PE 13倍，折價37.1%，營收年增77%，伺服器需求強勁。風險：大盤不穩，短期可能續跌。",
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 100.0,
-        "maeDay": 913.2
+        "hitRateDay": 66.7,
+        "maeDay": 1101.0
       },
       "mktHistory": [
         {
@@ -6782,22 +7052,76 @@
           "predMonth": 800.0,
           "actualMonth": null,
           "hitDay": true
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": 80.0,
+          "actualDay": -1396.4,
+          "predNext": 80.0,
+          "actualNext": -1396.4,
+          "predWeek": 250.0,
+          "actualWeek": null,
+          "predMonth": 500.0,
+          "actualMonth": null,
+          "hitDay": false
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "2451",
+          "name": "創見",
+          "retDay": 1.39,
+          "retNext": null,
+          "ret5": 1.39,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "2344",
+          "name": "華邦電",
+          "retDay": -3.85,
+          "retNext": null,
+          "ret5": -3.85,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 100.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "6143",
+          "name": "振曜",
+          "retDay": 0.42,
+          "retNext": null,
+          "ret5": 0.42,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 71.0,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "4966",
           "name": "譜瑞-KY",
           "retDay": 5.2,
-          "retNext": null,
-          "ret5": 5.2,
-          "ret5Days": 1,
+          "retNext": 1.56,
+          "ret5": 1.56,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 404.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 390.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -6805,13 +7129,13 @@
           "code": "8422",
           "name": "可寧衛*",
           "retDay": -0.87,
-          "retNext": null,
-          "ret5": -0.87,
-          "ret5Days": 1,
+          "retNext": -1.52,
+          "ret5": -1.52,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 22.85,
-          "priceDate": "2026-12-22"
+          "currentPrice": 22.7,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -6819,13 +7143,13 @@
           "code": "6669",
           "name": "緯穎",
           "retDay": -2.99,
-          "retNext": null,
-          "ret5": -2.99,
-          "ret5Days": 1,
+          "retNext": -7.76,
+          "ret5": -7.76,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 1625.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 1545.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -6834,12 +7158,12 @@
           "name": "廣達",
           "retDay": 1.6,
           "retNext": 1.96,
-          "ret5": 1.96,
-          "ret5Days": 2,
+          "ret5": 3.02,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -6848,12 +7172,12 @@
           "name": "鴻海",
           "retDay": 2.47,
           "retNext": 1.35,
-          "ret5": 1.35,
-          "ret5Days": 2,
+          "ret5": -1.35,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -6862,12 +7186,12 @@
           "name": "台泥",
           "retDay": 1.48,
           "retNext": 0.21,
-          "ret5": 0.21,
-          "ret5Days": 2,
+          "ret5": -0.64,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 23.65,
-          "priceDate": "2026-12-22"
+          "currentPrice": 23.45,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -6877,56 +7201,56 @@
       "icon": "🟣",
       "color": "#6d28d9",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": -230,
-        "nextPts": -60,
-        "weekPts": 280,
-        "monthPts": 850,
-        "note": "外資現貨由買轉賣158.11億、期貨空方未平倉比仍高達96.59%（空8487.39億對多299.68億），期指均值分數自-58.54惡化至-434.06，加上台積電ADR重挫3.05%、VIX回升至37.42、台幣貶至33.108，12/23開盤承壓，權值股（台積電-2.28%、欣興-9.98%）仍有補跌壓力。但期現價差仍為正284.51點、市場可用資金比升至0.6185、融資餘額僅小增32.74億至4243.33億，未见斷頭式去槓桿，且上漲家數比0.4699顯示為權值股拖累而非全面潰堤。候選池多數個股20日報酬仍近+10%，中期多頭結構未破，故研判短線小幅回檔震盪、週與月線仍偏多，資金轉向網通與記憶體等逆勢強勢族群。"
+        "targetDate": "2026-12-24",
+        "dayPts": 160,
+        "nextPts": 120,
+        "weekPts": 300,
+        "monthPts": 550,
+        "note": "12/23加權指數重挫1396.36點並收在當日最低37271.13，上漲家數比僅0.1835、VIX升至39.14，短線賣壓明顯；但外資現貨逆勢買超104.37億，期貨空單比由0.9659降至0.9427、多單比升至0.0573，期指均值自-434.06翻正至688.74，價差雖收斂仍維持119.87正價差，顯示期貨端先行回補。融資單日大減410.3億（籌碼洗清）、台積電ADR逆勢+0.75%至349.74、台幣升值至33.044，有利12/24出現低檔技術性反彈。惟OTC單日重挫4.63%、投信賣超95.12億且自營賣超58.75億，中小型股斷頭壓力未解，故僅保守偏多看待，中期維持高檔震盪整理格局。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "3704",
-          "name": "合勤控",
-          "entry": "54.5～55.8",
-          "target": "60.5",
-          "stop": "52.3",
-          "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
-          "reason": "大盤-853.2點下逆勢漲停9.84%收55.8創1個月新高，外資單日買超12008張、三大法人合計+12085張且連5買，量比3.34異常爆量，屬網通族群（中磊+9.91%、智易+9.86%、神準+9.66%）同步轉強的領頭羊；營收月增35.0%、年增78.5%，PE17.7低於10年均值22.5，籌碼呈弱換強。主要風險：漲停後隔日沖賣壓與融資訊號「增危險」，且beta0.73仍受大盤續跌拖累，若跌破52.3（12/22低點51.0上緣）代表追價買盤失效。",
-          "currentPrice": 55.8,
-          "priceDate": "2026-12-22"
+          "code": "2382",
+          "name": "廣達",
+          "entry": "284～289.5",
+          "target": "310",
+          "stop": "275",
+          "horizonTag": "📈 適合中期(週/5日)",
+          "reason": "大盤跌3.61%當日仍逆勢收紅+1.05%且收在當日最高289.5，三大法人買超7940張、投信單日大買15450張且連續12日買超，量能放大至20日均量1.57倍；本益比11.3低於10年均值17.1，營收年增91.9%、ROE 37.4%，融資使用率僅1.16%、90日分位0.021幾無散戶浮額。風險：外資單日仍賣超7004張呈現土洋對作，且股價貼近1個月高點290，若大盤續破37263低點易遭補跌。",
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
-          "code": "2344",
-          "name": "華邦電",
-          "entry": "101.5～104",
-          "target": "116",
-          "stop": "97.5",
-          "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "記憶體超級循環基本面明確：營收年增254%、月增3.94%，毛利率70.6%、營益率53.2%、ROE70.4%，財務分數89，PE僅6.47遠低於10年均值27.8；12/22大盤重挫下仍收紅0.48%，法人買超11943張（外資+10355）連2買，籌碼弱換強、融資使用率7.15%且屬「小增健康」。風險：當日高點110留長上影（收104）顯示上方獲利賣壓重，beta1.47若指數續跌易回測101.5低點，月高128與現價乖離大，須嚴守97.5停損。",
-          "currentPrice": 104.0,
-          "priceDate": "2026-12-22"
+          "code": "2451",
+          "name": "創見",
+          "entry": "285～291.5",
+          "target": "312",
+          "stop": "274",
+          "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
+          "reason": "記憶體模組族群逆勢收紅+1.39%，法人買超5345張、投信買超6605張並連續11日買超，量能達20日均量2.51倍（異常爆量）；本益比4.14遠低於10年均值16.8，財務分數83、毛利率56.5%、營益率52.4%、ROE 66%，營收年增93.4%，融資90日分位僅0.02且呈融資大退，籌碼乾淨。風險：近5日已漲9.82%但20日仍-10%，營收月減22.2%，異常爆量後隔日震盪加劇，VIX 39.14環境下須嚴守274停損。",
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
-          "code": "3260",
-          "name": "威剛",
-          "entry": "333～342",
-          "target": "376",
-          "stop": "318",
-          "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "逆勢+3.79%收342創1個月新高，近5日+5.59%明顯抗跌；投信買超4073張、法人合計+2517張並連14日買超（月累計5.68%），量比1.82爆量、籌碼弱換強，融資百分位僅0.021屬「融資大退」籌碼乾淨，券資比40.6%具軋空條件；PE2.99、ROE113%、營收年增180%，記憶體模組獲利爆發。風險：外資仍賣924張、營收月減8.06%，短線漲多且beta0.98隨大盤波動，若失守318（12/22低點326.5下方）則軋空題材失效。",
-          "currentPrice": 342.0,
-          "priceDate": "2026-12-22"
+          "code": "2412",
+          "name": "中華電",
+          "entry": "167～169.5",
+          "target": "178",
+          "stop": "162",
+          "horizonTag": "🏦 適合長期(月/20日)",
+          "reason": "高波動避風港：1個月beta僅-0.07，12/23僅小跌1.74%優於大盤-3.61%與OTC-4.63%，法人買超3581張（外資2489、投信955）且連8日買超，量縮至20日均量0.44顯示賣壓枯竭，融資使用率0.05%、90日分位0.245並呈融資大退；營收年增8.81%、營益率22.8%，股價169.5仍在月高174.5之下具修復空間。風險：本益比31.1高於10年均值25.0，估值偏貴且防禦股在強反彈日易落後，若外資持續調節權值股仍可能回測月低157.5區。",
+          "currentPrice": 169.5,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 0.0,
-        "maeDay": 1088.2
+        "hitRateDay": 33.3,
+        "maeDay": 1114.3
       },
       "mktHistory": [
         {
@@ -6952,22 +7276,76 @@
           "predMonth": 780.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -230.0,
+          "actualDay": -1396.4,
+          "predNext": -60.0,
+          "actualNext": -1396.4,
+          "predWeek": 280.0,
+          "actualWeek": null,
+          "predMonth": 850.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "3704",
+          "name": "合勤控",
+          "retDay": 0.18,
+          "retNext": null,
+          "ret5": 0.18,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 55.9,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "2344",
+          "name": "華邦電",
+          "retDay": -3.85,
+          "retNext": null,
+          "ret5": -3.85,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 100.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "3260",
+          "name": "威剛",
+          "retDay": -1.17,
+          "retNext": null,
+          "ret5": -1.17,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 338.0,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "2382",
           "name": "廣達",
           "retDay": 0.35,
-          "retNext": null,
-          "ret5": 0.35,
-          "ret5Days": 1,
+          "retNext": 1.4,
+          "ret5": 1.4,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -6975,13 +7353,13 @@
           "code": "2317",
           "name": "鴻海",
           "retDay": -1.1,
-          "retNext": null,
-          "ret5": -1.1,
-          "ret5Days": 1,
+          "retNext": -3.73,
+          "ret5": -3.73,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -6989,13 +7367,13 @@
           "code": "2330",
           "name": "台積電",
           "retDay": -2.28,
-          "retNext": null,
-          "ret5": -2.28,
-          "ret5Days": 1,
+          "retNext": -5.92,
+          "ret5": -5.92,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 2145.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 2065.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7004,12 +7382,12 @@
           "name": "鴻海",
           "retDay": 2.47,
           "retNext": 1.35,
-          "ret5": 1.35,
-          "ret5Days": 2,
+          "ret5": -1.35,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7018,12 +7396,12 @@
           "name": "廣達",
           "retDay": 1.6,
           "retNext": 1.96,
-          "ret5": 1.96,
-          "ret5Days": 2,
+          "ret5": 3.02,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7032,12 +7410,12 @@
           "name": "緯創",
           "retDay": 2.69,
           "retNext": -0.34,
-          "ret5": -0.34,
-          "ret5Days": 2,
+          "ret5": -3.37,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 148.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 143.5,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -7047,56 +7425,56 @@
       "icon": "🔶",
       "color": "#ea580c",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
+        "targetDate": "2026-12-24",
         "dayPts": 120,
-        "nextPts": 100,
-        "weekPts": 250,
-        "monthPts": 500,
-        "note": "2026-12-22 加權指數大跌 853.20 點收 38667.49，外資現貨賣超 158.11 億、投信賣超 20.6 億，但外資期貨空單由 8859 口縮減至 8487.39 口、多單比率回升至 3.41%，偏空部位略有回補跡象。惟台積電 ADR 下跌 3.05% 至 347.12、VIX 升至 37.42、上漲家數比率僅 46.99%，短線仍承壓，預估 12/23 開低後震盪小幅收紅。中期觀察期現貨價差維持正 284.51、融資餘額 4243.33 億僅增 32.74 億，籌碼未失控，預期 5 日內溫和反彈、20 日內區間震盪偏多。"
+        "nextPts": 150,
+        "weekPts": 350,
+        "monthPts": 800,
+        "note": "昨日加權指數暴跌1396.36點至37271.13，但外資期貨多單大增至476.72口、多空比回升至0.0573，期現貨價差由284.51大幅收斂至119.87，期指均值分數由-434.06反轉為688.74，加上台積電ADR 349.74上漲0.75%且台幣升值至33.044，顯示短線止跌反彈動能。惟VIX升至39.14、上漲家數比率僅0.1835、融資餘額大減410.3億，籌碼恐慌未散，反彈幅度預期有限，中期仍需觀察外資現貨買超能否延續（昨日+104.37億）。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "3704",
-          "name": "合勤控",
-          "entry": "54.5～56.5",
-          "target": "60～62",
-          "stop": "51.5",
+          "code": "5388",
+          "name": "中磊",
+          "entry": "99～103",
+          "target": "110",
+          "stop": "95",
           "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
-          "reason": "12/22 收 55.8 大漲 9.84% 漲停、異常爆量（量比 3.34），外資買超 12008 口、三大法人合計買超 12085 口且連 5 日買超（inst_streak 5），20 日報酬 +7.66%，籌碼集中短線動能強；風險為漲停後隔日易劇烈震盪、台積電 ADR -3.05% 及 VIX 37.42 带來大盤開低壓力。",
-          "currentPrice": 55.8,
-          "priceDate": "2026-12-22"
+          "reason": "昨日逆勢大漲9.44%收102.0，成交量異常爆量達10.07倍，三大法人同步買超（外資+22087張、投信+963張、自營商+315張，inst_streak連6日且近月累計+13.7%），籌碼集中度高。主要風險為大盤恐慌情緒未散（上漲家數比率僅0.1835）及融資餘額大減410.3億可能壓抑追價力道。",
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
-          "code": "2451",
-          "name": "創見",
-          "entry": "282～290",
-          "target": "302～308",
-          "stop": "270",
-          "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "12/22 收 287.5 上漲 2.5% 且爆量（量比 2.49），投信買超 5158 口、三大法人合計買超 3180 口連 10 日買超（inst_streak 10），財務分數 83、ROE 66%、券資比 20.9% 具軋空題材，20 日報酬 +9.91%；風險為外資賣超 1964 口、半導體族群受台積電 ADR -3.05% 及聯電/南亞科回檔拖累。",
-          "currentPrice": 287.5,
-          "priceDate": "2026-12-22"
+          "code": "3596",
+          "name": "智易",
+          "entry": "202～208",
+          "target": "225",
+          "stop": "192",
+          "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
+          "reason": "昨日強攻9.76%收盤價208.0創1個月新高，量能異常爆量7.65倍，三大法人全面買超且法人連續買超達11日（inst_streak=11，近月累計+4.5%），短線動能強勁。風險在於融資使用率達4.85%偏高，大盤若再度恐慌下殺恐引發多殺多。",
+          "currentPrice": 208.0,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
-          "code": "1477",
-          "name": "聚陽",
-          "entry": "290～300",
-          "target": "318～325",
-          "stop": "275",
-          "horizonTag": "🏦 適合長期(月/20日)",
-          "reason": "12/22 收 298 上漲 2.05%，三大法人連 5 日買超（合計 +252 口、近月買超 4.83%），財務分數 57、ROE 29%、股價低於合理價 19.8%（fair_disc -19.8%）具長期投資價值，PE 19.7 接近十年均 20.0；風險為量縮（量比 0.59）、外資賣超 374 口及紡織景氣循環波動。",
-          "currentPrice": 298.0,
-          "priceDate": "2026-12-22"
+          "code": "2379",
+          "name": "瑞昱",
+          "entry": "840～860",
+          "target": "900",
+          "stop": "820",
+          "horizonTag": "📈 適合中期(週/5日)",
+          "reason": "半導體權值股昨日逆勢收紅+0.71%至856.0，成交量爆量1.99倍且呈現弱手回流，外資買超3090張、法人連續買超9日（inst_streak=9），5日報酬率6.36%顯示資金低接意願。作為權值股止跌對大盤具指標意義，適合中期布局；風險為外資持股比率已達53.2%高檔，後續調節賣壓需留意。",
+          "currentPrice": 856.0,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 50.0,
-        "maeDay": 985.8
+        "hitRateDay": 33.3,
+        "maeDay": 1162.6
       },
       "mktHistory": [
         {
@@ -7122,22 +7500,76 @@
           "predMonth": 600.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": 120.0,
+          "actualDay": -1396.4,
+          "predNext": 100.0,
+          "actualNext": -1396.4,
+          "predWeek": 250.0,
+          "actualWeek": null,
+          "predMonth": 500.0,
+          "actualMonth": null,
+          "hitDay": false
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "3704",
+          "name": "合勤控",
+          "retDay": 0.18,
+          "retNext": null,
+          "ret5": 0.18,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 55.9,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "2451",
+          "name": "創見",
+          "retDay": 1.39,
+          "retNext": null,
+          "ret5": 1.39,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "1477",
+          "name": "聚陽",
+          "retDay": -2.52,
+          "retNext": null,
+          "ret5": -2.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 290.5,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "2317",
           "name": "鴻海",
           "retDay": -1.1,
-          "retNext": null,
-          "ret5": -1.1,
-          "ret5Days": 1,
+          "retNext": -3.73,
+          "ret5": -3.73,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -7145,13 +7577,13 @@
           "code": "2382",
           "name": "廣達",
           "retDay": 0.35,
-          "retNext": null,
-          "ret5": 0.35,
-          "ret5Days": 1,
+          "retNext": 1.4,
+          "ret5": 1.4,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -7159,13 +7591,13 @@
           "code": "2330",
           "name": "台積電",
           "retDay": -2.28,
-          "retNext": null,
-          "ret5": -2.28,
-          "ret5Days": 1,
+          "retNext": -5.92,
+          "ret5": -5.92,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 2145.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 2065.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7174,12 +7606,12 @@
           "name": "盟立",
           "retDay": -1.51,
           "retNext": -3.78,
-          "ret5": -3.78,
-          "ret5Days": 2,
+          "ret5": -11.34,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 191.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 176.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7188,12 +7620,12 @@
           "name": "廣達",
           "retDay": 1.6,
           "retNext": 1.96,
-          "ret5": 1.96,
-          "ret5Days": 2,
+          "ret5": 3.02,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7202,12 +7634,12 @@
           "name": "力旺",
           "retDay": 9.94,
           "retNext": 15.99,
-          "ret5": 15.99,
-          "ret5Days": 2,
+          "ret5": 9.08,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 4025.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 3785.0,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -7217,56 +7649,56 @@
       "icon": "🌙",
       "color": "#0891b2",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": -180,
-        "nextPts": -140,
-        "weekPts": -420,
-        "monthPts": -600,
-        "note": "12/22 加權下跌 853.20 點，台積 ADR 跌 3.05%、美元兌台幣升至 33.108，且外資現貨賣超 158.11，電子權值仍承壓。外資期貨空單占比 96.59%、期指均值 -434.06，VIX 37.42，週／月情緒為 -335.00／-355.75，因此各周期先採偏弱預估。惟期現貨正價差 284.51 點、可用資金比 0.6185，且小型股僅跌 0.35% 對大型股跌 3.06%，判斷為權值主跌、個股輪動而非全面恐慌。"
+        "targetDate": "2026-12-24",
+        "dayPts": 260,
+        "nextPts": 180,
+        "weekPts": 420,
+        "monthPts": 600,
+        "note": "12/23 加權收 37271.13、幾乎貼近當日低點 37263.14，上漲比率僅 18.35% 且 VIX 升至 39.14，顯示殺盤後仍屬高波動弱勢結構。隔日反彈依據是外資現貨轉為買超 104.37 億元、期貨均值分數由 -434.06 升至 688.74，外資期貨多單比率由 3.41% 升至 5.73%，且台積電 ADR 上漲 0.75%、美元兌台幣回落至 33.044。惟期現貨正價差已縮至 119.87，上市融資餘額降至 4202.3、長多斷頭池指標升至 1187.0，加上 OTC 單日跌 4.63%，故僅預估技術性反彈，週月尺度以震盪修復而非 V 形翻多看待。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "3704",
-          "name": "合勤控",
-          "entry": "54.0～55.8",
-          "target": "60.5",
-          "stop": "51.0",
-          "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
-          "reason": "12/22 以 55.8 元收在最高價、漲 9.84%，三大法人合計買超 12,085 張，其中外資買超 12,008 張；量比 3.34 且為紅K，營收月增 35.0%、年增 78.5%，動能與籌碼同向。主要風險是異常爆量後容易開高震盪，且融資訊號為「增危險」，若漲停打開後承接不足，須嚴守停損。",
-          "currentPrice": 55.8,
-          "priceDate": "2026-12-22"
+          "code": "2382",
+          "name": "廣達",
+          "entry": "284～289",
+          "target": "306",
+          "stop": "277",
+          "horizonTag": "📈 適合中期(週/5日)",
+          "reason": "12/23 逆勢上漲 1.05% 收紅K，投信買超 15450 張、法人合計買超 7940 張，法人連買 12 日，成交量為 20 日均量 1.57 倍；融資使用率僅 1.16%、90 日百分位 0.021，本益比 11.3 倍低於十年均值 17.1 倍，且營收年增 91.9%。主要風險是外資賣超 7004 張，收盤 289.5 已貼近一個月高點 290，大盤若續弱將壓縮突破空間。",
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
-          "code": "3260",
-          "name": "威剛",
-          "entry": "330～342",
-          "target": "365",
-          "stop": "318",
+          "code": "2451",
+          "name": "創見",
+          "entry": "283～291",
+          "target": "312",
+          "stop": "274",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "12/22 逆勢上漲 3.79%，近 5 日上漲 5.59%，投信買超 4,073 張、法人連續買超 14 天，量比 1.82；本益比 2.99、營收年增 180%，大戶週變化 +0.0189、散戶 -0.0141，籌碼結構偏多。風險為外資當日賣超 924 張、營收月減 8.06%，且券資比 40.6% 可能放大雙向震盪。",
-          "currentPrice": 342.0,
-          "priceDate": "2026-12-22"
+          "reason": "投信買超 6605 張、法人合計買超 5345 張，法人連買 11 日；12/23 逆勢上漲 1.39% 收紅K，成交量為 20 日均量 2.51 倍，融資 90 日百分位僅 0.02 且呈融資大退。本益比 4.14 倍、營收年增 93.4%、財務分數 83，但外資賣超 1312 張、券資比達 23.2%，且 20 日報酬仍為 -10%，須防記憶體股高波動與短線獲利了結。",
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
-          "code": "5388",
-          "name": "中磊",
-          "entry": "90.0～93.2",
-          "target": "100",
-          "stop": "86.5",
+          "code": "6446",
+          "name": "藥華藥",
+          "entry": "1380～1420",
+          "target": "1510",
+          "stop": "1338",
           "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
-          "reason": "12/22 漲 9.91% 並收在 93.2 元最高價，外資買超 4,454 張、三大法人買超 4,975 張，量比 7.87，配合營收年增 55.0%，屬通信網路強勢股。風險是異常爆量與融資「增危險」，且本益比 17.8 高於十年均值 15.6，若隔日量能不能續強，漲停打開後的回落速度可能很快。",
-          "currentPrice": 93.2,
-          "priceDate": "2026-12-22"
+          "reason": "12/23 上漲 9.06% 收紅K，成交量為 20 日均量 4.03 倍，外資、投信、自營分別買超 998、771、33 張，法人連買 14 日；營收年增 102%、財務分數 96，融資 90 日百分位僅 0.021，券資比亦僅 0.17%。惟本益比已達 65.7 倍，收盤 1445 接近當日高點 1455，短線漲多後不宜追價，主要風險為隔日開高走低與獲利了結。",
+          "currentPrice": 1445.0,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 0.0,
-        "maeDay": 1098.2
+        "hitRateDay": 33.3,
+        "maeDay": 1137.6
       },
       "mktHistory": [
         {
@@ -7292,22 +7724,76 @@
           "predMonth": 480.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -180.0,
+          "actualDay": -1396.4,
+          "predNext": -140.0,
+          "actualNext": -1396.4,
+          "predWeek": -420.0,
+          "actualWeek": null,
+          "predMonth": -600.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "3704",
+          "name": "合勤控",
+          "retDay": 0.18,
+          "retNext": null,
+          "ret5": 0.18,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 55.9,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "3260",
+          "name": "威剛",
+          "retDay": -1.17,
+          "retNext": null,
+          "ret5": -1.17,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 338.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "5388",
+          "name": "中磊",
+          "retDay": 9.44,
+          "retNext": null,
+          "ret5": 9.44,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 102.0,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "2382",
           "name": "廣達",
           "retDay": 0.35,
-          "retNext": null,
-          "ret5": 0.35,
-          "ret5Days": 1,
+          "retNext": 1.4,
+          "ret5": 1.4,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -7315,13 +7801,13 @@
           "code": "2330",
           "name": "台積電",
           "retDay": -2.28,
-          "retNext": null,
-          "ret5": -2.28,
-          "ret5Days": 1,
+          "retNext": -5.92,
+          "ret5": -5.92,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 2145.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 2065.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -7329,13 +7815,13 @@
           "code": "2317",
           "name": "鴻海",
           "retDay": -1.1,
-          "retNext": null,
-          "ret5": -1.1,
-          "ret5Days": 1,
+          "retNext": -3.73,
+          "ret5": -3.73,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7344,12 +7830,12 @@
           "name": "鴻海",
           "retDay": 2.47,
           "retNext": 1.35,
-          "ret5": 1.35,
-          "ret5Days": 2,
+          "ret5": -1.35,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7358,12 +7844,12 @@
           "name": "廣達",
           "retDay": 1.6,
           "retNext": 1.96,
-          "ret5": 1.96,
-          "ret5Days": 2,
+          "ret5": 3.02,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7372,12 +7858,12 @@
           "name": "台灣大",
           "retDay": -0.78,
           "retNext": -1.56,
-          "ret5": -1.56,
-          "ret5Days": 2,
+          "ret5": -2.33,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 126.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 125.5,
+          "priceDate": "2026-12-23"
         }
       ]
     },
@@ -7387,56 +7873,56 @@
       "icon": "💎",
       "color": "#059669",
       "status": "active",
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "mktForecast": {
-        "targetDate": "2026-12-23",
-        "dayPts": -180,
-        "nextPts": -80,
-        "weekPts": -250,
-        "monthPts": 200,
-        "note": "加權指數12/22回檔853點收38667，期指均值轉負至-434.06、view_month -355.75，短線動能明顯轉弱；外資現貨賣超158.11億元、TSM ADR下跌3.05%，電子權值股承壓，且市場漲跌家數淨值-60、上漲比例僅0.4699。惟期現貨價差仍維持+284.51正價差、VIX回落至37.42，外資期貨空方未平倉比高達0.9659，跌深具軋空反彈潛力，預估12/23震盪小跌、週線保守，月線則可望隨跌深反彈回穩。"
+        "targetDate": "2026-12-24",
+        "dayPts": 180,
+        "nextPts": 120,
+        "weekPts": 420,
+        "monthPts": 850,
+        "note": "加權指數連兩日重挫合計約2250點後，12/23外資現貨轉為買超104.37億元，外資期貨空方未平倉占比由0.9659降至0.9427，期指均值更由-434.06翻正至688.74，期現貨價差收斂至119.87，加上台積電ADR上漲0.75%，短線具備跌深反彈條件。惟VIX升至39.14、上漲家數占比僅18.35%、櫃指重挫4.63%，且融資單日大減410.3億顯示去槓桿尚未結束，反彈高度受限，預估12/24小幅收紅，週線與月線則在劇烈震盪中緩步修復。"
       },
       "top3Today": [
         {
           "rank": 1,
-          "code": "2344",
-          "name": "華邦電",
-          "entry": "100～104",
-          "target": "116",
-          "stop": "95",
-          "horizonTag": "🏦 適合長期(月/20日)",
-          "reason": "外資單日買超10355張、三大法人合計買超11943張，大盤重挫853點下仍逆勢收紅0.48%收104元，相對強勢明確；營收年增254%、ROE 70.4%、財務分數89，本益比6.47倍遠低於十年均值27.8倍，記憶體景氣循環支撐中長線。風險：融資使用率7.15%與券空比6.44%偏高，若記憶體報價出現雜音恐引發獲利了結賣壓。",
-          "currentPrice": 104.0,
-          "priceDate": "2026-12-22"
+          "code": "2330",
+          "name": "台積電",
+          "entry": "2040～2070",
+          "target": "2160",
+          "stop": "1985",
+          "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
+          "reason": "12/23重挫-3.73%收2065元後，TSMC ADR逆勢上漲0.75%提供隔夜正向指引，外資現貨同步買超104.37億元；本益比21倍低於十年均值25倍，財務體質fin_score 94、ROE 45.2%，營收年增63.5%，具跌深反彈與估值下檔保護。風險：VIX高達39.14且大盤漲跌家數比僅0.1835，若美科技股反轉，可能回測月低點1960附近。",
+          "currentPrice": 2065.0,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 2,
-          "code": "2379",
-          "name": "瑞昱",
-          "entry": "828～850",
-          "target": "935",
-          "stop": "788",
-          "horizonTag": "⚡ 適合短期(當沖/隔日沖)",
-          "reason": "放量長紅大漲9.96%收850元創近月新高，量能比3.58屬異常爆量，外資買超4210張、法人連續8日買超，營收年增55.1%，網通晶片題材帶動技術面突破。風險：單日漲幅已近漲停，短線追價風險高，本益比29.2倍高於十年均值19.4倍，爆量後若量能退潮恐快速回測支撐。",
-          "currentPrice": 850.0,
-          "priceDate": "2026-12-22"
+          "code": "2382",
+          "name": "廣達",
+          "entry": "284～290",
+          "target": "305",
+          "stop": "276",
+          "horizonTag": "📈 適合中期(週/5日)",
+          "reason": "大盤重挫3.6%當日逆勢收紅+1.05%，展現明確相對強勢；投信大買15450張、三大法人合計+7940張且法人連續買超12日，營收年增91.9%反映AI伺服器需求強勁，成交量放大1.57倍紅K。風險：外資當日賣超7004張，且股價逼近月高290元，若大盤續弱恐出現補跌壓力。",
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "rank": 3,
           "code": "2451",
           "name": "創見",
-          "entry": "279～287",
-          "target": "312",
-          "stop": "266",
+          "entry": "284～294",
+          "target": "315",
+          "stop": "272",
           "horizonTag": "📈 適合中期(週/5日)",
-          "reason": "投信單日買超5158張、法人連續10日買超，逆勢上漲2.5%收287.5元；本益比僅4.09倍遠低於十年均值16.8倍，ROE 66%、財務分數83，營收年增93.4%受惠記憶體漲價題材。風險：營收動能-22.2%顯示短線營收波動，券空比20.9%偏高，若跌破月線支撐宜嚴設停損。",
-          "currentPrice": 287.5,
-          "priceDate": "2026-12-22"
+          "reason": "本益比僅4.14倍遠低於十年均值16.8倍，ROE 66%、營收年增93.4%，記憶體上行週期直接受惠；法人連買11日、投信單日+6605張，成交量異常爆量2.51倍收紅K，5日漲幅9.82%顯示資金回流。風險：融券餘額偏高達23.2%，多空對峙劇烈，若量能退潮恐出現大幅震盪。",
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
         }
       ],
       "mktStats": {
-        "hitRateDay": 50.0,
-        "maeDay": 958.2
+        "hitRateDay": 66.7,
+        "maeDay": 1044.3
       },
       "mktHistory": [
         {
@@ -7462,22 +7948,76 @@
           "predMonth": 500.0,
           "actualMonth": null,
           "hitDay": false
+        },
+        {
+          "date": "2026-12-22 ➔ 12/23",
+          "predDay": -180.0,
+          "actualDay": -1396.4,
+          "predNext": -80.0,
+          "actualNext": -1396.4,
+          "predWeek": -250.0,
+          "actualWeek": null,
+          "predMonth": 200.0,
+          "actualMonth": null,
+          "hitDay": true
         }
       ],
       "stockHistory": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "code": "2344",
+          "name": "華邦電",
+          "retDay": -3.85,
+          "retNext": null,
+          "ret5": -3.85,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 100.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "code": "2379",
+          "name": "瑞昱",
+          "retDay": 0.71,
+          "retNext": null,
+          "ret5": 0.71,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 856.0,
+          "priceDate": "2026-12-23"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "code": "2451",
+          "name": "創見",
+          "retDay": 1.39,
+          "retNext": null,
+          "ret5": 1.39,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 291.5,
+          "priceDate": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "rank": 1,
           "code": "2330",
           "name": "台積電",
           "retDay": -2.28,
-          "retNext": null,
-          "ret5": -2.28,
-          "ret5Days": 1,
+          "retNext": -5.92,
+          "ret5": -5.92,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 2145.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 2065.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -7485,13 +8025,13 @@
           "code": "2382",
           "name": "廣達",
           "retDay": 0.35,
-          "retNext": null,
-          "ret5": 0.35,
-          "ret5Days": 1,
+          "retNext": 1.4,
+          "ret5": 1.4,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-22",
@@ -7499,13 +8039,13 @@
           "code": "2352",
           "name": "佳世達",
           "retDay": 0.18,
-          "retNext": null,
-          "ret5": 0.18,
-          "ret5Days": 1,
+          "retNext": -2.3,
+          "ret5": -2.3,
+          "ret5Days": 2,
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
-          "currentPrice": 28.35,
-          "priceDate": "2026-12-22"
+          "currentPrice": 27.65,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7514,12 +8054,12 @@
           "name": "台積電",
           "retDay": 3.29,
           "retNext": 0.94,
-          "ret5": 0.94,
-          "ret5Days": 2,
+          "ret5": -2.82,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 2145.0,
-          "priceDate": "2026-12-22"
+          "currentPrice": 2065.0,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7528,12 +8068,12 @@
           "name": "鴻海",
           "retDay": 2.47,
           "retNext": 1.35,
-          "ret5": 1.35,
-          "ret5Days": 2,
+          "ret5": -1.35,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 225.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 219.5,
+          "priceDate": "2026-12-23"
         },
         {
           "date": "2026-12-21",
@@ -7542,15 +8082,15 @@
           "name": "廣達",
           "retDay": 1.6,
           "retNext": 1.96,
-          "ret5": 1.96,
-          "ret5Days": 2,
+          "ret5": 3.02,
+          "ret5Days": 3,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
-          "currentPrice": 286.5,
-          "priceDate": "2026-12-22"
+          "currentPrice": 289.5,
+          "priceDate": "2026-12-23"
         }
       ]
     }
   ],
-  "priceAsOf": "2026-12-22"
+  "priceAsOf": "2026-12-23"
 }
