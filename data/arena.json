@@ -2461,15 +2461,15 @@
         {
           "date": "2026-12-24",
           "rank": 3,
-          "code": "1476",
-          "name": "儒鴻",
-          "retDay": 0.0,
+          "code": "2535",
+          "name": "達欣工",
+          "retDay": -0.22,
           "retNext": null,
-          "ret5": 0.0,
+          "ret5": -0.22,
           "ret5Days": 1,
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
-          "currentPrice": 386.5,
+          "currentPrice": 92.6,
           "priceDate": "2026-12-24"
         },
         {
