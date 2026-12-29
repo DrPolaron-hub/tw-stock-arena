@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29 07:35:19",
+  "generatedAt": "2026-12-30 07:10:17",
   "sourceFile": "arena_sync",
   "dataDate": {
-    "asof": "2026-12-28 (週一收盤，週二 12/29 開盤展望)",
-    "marketClose": 37870.34,
-    "marketChg": -169.68
+    "asof": "2026-12-29 (週二收盤，週三 12/30 開盤展望)",
+    "marketClose": 38774.44,
+    "marketChg": 904.1
   },
   "staleThresholdDays": 2,
   "models": [
@@ -13,24 +13,24 @@
       "name": "Gemini",
       "icon": "♊",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "claude",
       "name": "Claude",
       "icon": "🟠",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "muse",
       "name": "Muse",
       "icon": "🎨",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "gpt",
@@ -45,48 +45,48 @@
       "name": "Grok",
       "icon": "⚫",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
       "icon": "🔵",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "qwen",
       "name": "Qwen",
       "icon": "🟣",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "mistral",
       "name": "Mistral",
       "icon": "🔶",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "kimi",
       "name": "Kimi",
       "icon": "🌙",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     },
     {
       "id": "glm",
       "name": "GLM",
       "icon": "💎",
       "status": "active",
-      "lastUpdate": "2026-12-29",
-      "targetDate": "2026-12-29"
+      "lastUpdate": "2026-12-30",
+      "targetDate": "2026-12-30"
     }
   ],
   "alert": null
