@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30 07:35:16",
+  "generatedAt": "2026-12-31 07:10:16",
   "sourceFile": "arena_sync",
   "dataDate": {
-    "asof": "2026-12-29 (週二收盤，週三 12/30 開盤展望)",
-    "marketClose": 38774.44,
-    "marketChg": 904.1
+    "asof": "2026-12-30 (週三收盤，週四 12/31 開盤展望)",
+    "marketClose": 39075.91,
+    "marketChg": 301.47
   },
   "staleThresholdDays": 2,
   "models": [
@@ -21,16 +21,16 @@
       "name": "Claude",
       "icon": "🟠",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     },
     {
       "id": "muse",
       "name": "Muse",
       "icon": "🎨",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     },
     {
       "id": "gpt",
@@ -45,49 +45,49 @@
       "name": "Grok",
       "icon": "⚫",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
       "icon": "🔵",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     },
     {
       "id": "qwen",
       "name": "Qwen",
       "icon": "🟣",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     },
     {
       "id": "mistral",
       "name": "Mistral",
       "icon": "🔶",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     },
     {
       "id": "kimi",
       "name": "Kimi",
       "icon": "🌙",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     },
     {
       "id": "glm",
       "name": "GLM",
       "icon": "💎",
       "status": "active",
-      "lastUpdate": "2026-12-30",
-      "targetDate": "2026-12-30"
+      "lastUpdate": "2026-12-31",
+      "targetDate": "2026-12-31"
     }
   ],
-  "alert": null
+  "alert": "以下模型資料落後超過 2 天：GPT（2026-12-28，落後 3 天）"
 }
