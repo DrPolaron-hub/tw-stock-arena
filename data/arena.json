@@ -453,6 +453,34 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": 0.32,
+          "retNext": null,
+          "ret5": 0.32,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 62.7,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 2,
+          "code": "2603",
+          "name": "長榮",
+          "retDay": 0.56,
+          "retNext": null,
+          "ret5": 0.56,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 271.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2603",
           "name": "長榮",
@@ -477,6 +505,20 @@
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
           "currentPrice": 125.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "2610",
+          "name": "華航",
+          "retDay": 4.49,
+          "retNext": null,
+          "ret5": 4.49,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 22.1,
           "priceDate": "2027-12-31"
         },
         {
@@ -2710,6 +2752,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "3045",
+          "name": "台灣大",
+          "retDay": 0.0,
+          "retNext": null,
+          "ret5": 0.0,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 129.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2412",
           "name": "中華電",
@@ -2724,6 +2780,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 2,
+          "code": "2357",
+          "name": "華碩",
+          "retDay": 0.12,
+          "retNext": null,
+          "ret5": 0.12,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 801.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 3,
           "code": "2357",
           "name": "華碩",
@@ -2734,6 +2804,20 @@
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
           "currentPrice": 801.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "2006",
+          "name": "東和鋼鐵",
+          "retDay": -0.44,
+          "retNext": null,
+          "ret5": -0.44,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 90.9,
           "priceDate": "2027-12-31"
         },
         {
@@ -4280,6 +4364,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": 0.32,
+          "retNext": null,
+          "ret5": 0.32,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 62.7,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "6669",
           "name": "緯穎",
@@ -4294,6 +4392,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 2,
+          "code": "4749",
+          "name": "新應材",
+          "retDay": 2.52,
+          "retNext": null,
+          "ret5": 2.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 610.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 3,
           "code": "2385",
           "name": "群光",
@@ -4304,6 +4416,20 @@
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
           "currentPrice": 101.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "4966",
+          "name": "譜瑞-KY",
+          "retDay": 0.52,
+          "retNext": null,
+          "ret5": 0.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 390.0,
           "priceDate": "2027-12-31"
         },
         {
@@ -6910,6 +7036,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "4749",
+          "name": "新應材",
+          "retDay": 2.52,
+          "retNext": null,
+          "ret5": 2.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 610.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2385",
           "name": "群光",
@@ -6924,6 +7064,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 2,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": 0.32,
+          "retNext": null,
+          "ret5": 0.32,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 62.7,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 3,
           "code": "2609",
           "name": "陽明",
@@ -6934,6 +7088,20 @@
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
           "currentPrice": 62.7,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "6409",
+          "name": "旭隼",
+          "retDay": 1.19,
+          "retNext": null,
+          "ret5": 1.19,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 766.0,
           "priceDate": "2027-12-31"
         },
         {
@@ -8335,6 +8503,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "2330",
+          "name": "台積電",
+          "retDay": -1.15,
+          "retNext": null,
+          "ret5": -1.15,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 2150.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2603",
           "name": "長榮",
@@ -8344,6 +8526,20 @@
           "ret5Days": 1,
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 271.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 2,
+          "code": "2603",
+          "name": "長榮",
+          "retDay": 0.56,
+          "retNext": null,
+          "ret5": 0.56,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
           "currentPrice": 271.0,
           "priceDate": "2027-12-31"
         },
@@ -8359,6 +8555,20 @@
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
           "currentPrice": 309.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "4749",
+          "name": "新應材",
+          "retDay": 2.52,
+          "retNext": null,
+          "ret5": 2.52,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 610.0,
           "priceDate": "2027-12-31"
         },
         {
@@ -8846,6 +9056,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "2451",
+          "name": "創見",
+          "retDay": 2.66,
+          "retNext": null,
+          "ret5": 2.66,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 309.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2451",
           "name": "創見",
@@ -8860,6 +9084,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 2,
+          "code": "2379",
+          "name": "瑞昱",
+          "retDay": 4.58,
+          "retNext": null,
+          "ret5": 4.58,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 959.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 3,
           "code": "8299",
           "name": "群聯",
@@ -8870,6 +9108,20 @@
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
           "currentPrice": 1845.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "6285",
+          "name": "啟碁",
+          "retDay": 6.08,
+          "retNext": null,
+          "ret5": 6.08,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 288.0,
           "priceDate": "2027-12-31"
         },
         {
@@ -9345,6 +9597,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "2451",
+          "name": "創見",
+          "retDay": 2.66,
+          "retNext": null,
+          "ret5": 2.66,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 309.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2344",
           "name": "華邦電",
@@ -9359,6 +9625,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 2,
+          "code": "6285",
+          "name": "啟碁",
+          "retDay": 6.08,
+          "retNext": null,
+          "ret5": 6.08,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 288.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 3,
           "code": "6443",
           "name": "元晶",
@@ -9369,6 +9649,20 @@
           "ret20": null,
           "tag": "⚡ 適合短期(當沖/隔日沖)",
           "currentPrice": 27.45,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "5904",
+          "name": "寶雅*",
+          "retDay": -0.65,
+          "retNext": null,
+          "ret5": -0.65,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 61.3,
           "priceDate": "2027-12-31"
         },
         {
@@ -9844,6 +10138,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "2451",
+          "name": "創見",
+          "retDay": 2.66,
+          "retNext": null,
+          "ret5": 2.66,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 309.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2344",
           "name": "華邦電",
@@ -9858,6 +10166,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 2,
+          "code": "6285",
+          "name": "啟碁",
+          "retDay": 6.08,
+          "retNext": null,
+          "ret5": 6.08,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "⚡ 適合短期(當沖/隔日沖)",
+          "currentPrice": 288.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 3,
           "code": "2330",
           "name": "台積電",
@@ -9868,6 +10190,20 @@
           "ret20": null,
           "tag": "🏦 適合長期(月/20日)",
           "currentPrice": 2150.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": 0.32,
+          "retNext": null,
+          "ret5": 0.32,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 62.7,
           "priceDate": "2027-12-31"
         },
         {
@@ -10343,6 +10679,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 1,
+          "code": "2451",
+          "name": "創見",
+          "retDay": 2.66,
+          "retNext": null,
+          "ret5": 2.66,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 309.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 2,
           "code": "2609",
           "name": "陽明",
@@ -10357,6 +10707,20 @@
         },
         {
           "date": "2027-12-31",
+          "rank": 2,
+          "code": "2330",
+          "name": "台積電",
+          "retDay": -1.15,
+          "retNext": null,
+          "ret5": -1.15,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "🏦 適合長期(月/20日)",
+          "currentPrice": 2150.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
           "rank": 3,
           "code": "2451",
           "name": "創見",
@@ -10367,6 +10731,20 @@
           "ret20": null,
           "tag": "📈 適合中期(週/5日)",
           "currentPrice": 309.0,
+          "priceDate": "2027-12-31"
+        },
+        {
+          "date": "2027-12-31",
+          "rank": 3,
+          "code": "2609",
+          "name": "陽明",
+          "retDay": 0.32,
+          "retNext": null,
+          "ret5": 0.32,
+          "ret5Days": 1,
+          "ret20": null,
+          "tag": "📈 適合中期(週/5日)",
+          "currentPrice": 62.7,
           "priceDate": "2027-12-31"
         },
         {
