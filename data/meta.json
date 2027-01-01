@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01 07:35:10",
-  "sourceFile": "arena_sync",
+  "generatedAt": "2027-01-01 17:42:31",
+  "sourceFile": "[GPT] validated recovery",
   "dataDate": {
     "asof": "2026-12-31 (週四收盤，週五 1/1 開盤展望)",
     "marketClose": 41540.04,
@@ -37,8 +37,8 @@
       "name": "GPT",
       "icon": "🟢",
       "status": "active",
-      "lastUpdate": "2026-12-28",
-      "targetDate": "2026-12-28"
+      "lastUpdate": "2027-01-01",
+      "targetDate": "2027-01-04"
     },
     {
       "id": "grok",
@@ -89,5 +89,5 @@
       "targetDate": "2027-01-04"
     }
   ],
-  "alert": "以下模型資料落後超過 2 天：GPT（2026-12-28，落後 4 天）"
+  "alert": null
 }
