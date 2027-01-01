@@ -722,13 +722,16 @@
             <button type="button" class="seg-btn" data-preset="all">全選（${totalSeries} 條）</button>
             <button type="button" class="seg-btn" data-preset="actual">僅看大盤</button>
             <button type="button" class="seg-btn" data-preset="top3">只看前 3 名</button>
+            <button type="button" class="seg-btn ${trendVisible.size === 0 ? 'active' : ''}" data-preset="none">全數取消</button>
           </div>
         </div>
         <div class="legend-bar" id="trendLegend">${chips}</div>
         <div class="chart-box">
-          ${hasChartLib
-            ? '<canvas id="trendCanvas"></canvas>'
-            : '<div class="trend-empty">無法載入圖表元件 Chart.js（請檢查網路或 CDN 連線後重新整理頁面）。</div>'}
+          ${!hasChartLib
+            ? '<div class="trend-empty">無法載入圖表元件 Chart.js（請檢查網路或 CDN 連線後重新整理頁面）。</div>'
+            : trendVisible.size === 0
+              ? '<div class="trend-empty">目前未選取任何曲線，請點選上方圖例加入要比較的曲線（例如「大盤實際走勢」搭配任意 AI 模型）。</div>'
+              : '<canvas id="trendCanvas"></canvas>'}
         </div>
         <p class="trend-note">
           <b>對齊口徑與顯示區間：</b>目前圖表顯示 <b>${esc(visStart)} ～ ${esc(visEnd)}</b>（完整已結算區間 ${esc(allRangeStart)} ～ ${esc(allRangeEnd)}${latestFc ? '；含待結算展望日 ' + esc(latestFc) : ''}）。
@@ -743,8 +746,8 @@
   function mountTrendChart() {
     destroyTrendChart();
     const canvas = $('trendCanvas');
-    if (!canvas || typeof window.Chart === 'undefined') return;
     ensureTrendVisible();
+    if (!canvas || typeof window.Chart === 'undefined' || trendVisible.size === 0) return;
     const td = buildTrendData();
     const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
     const gridColor = isDark ? 'rgba(148,163,184,0.16)' : 'rgba(100,116,139,0.18)';
@@ -907,6 +910,8 @@
             .slice(0, 3)
             .map(m => m.id);
           trendVisible = new Set(['actual', ...top3]);
+        } else if (p === 'none') {
+          trendVisible = new Set();
         }
         renderMain();
       };
