@@ -42,6 +42,19 @@
   let trendRange = '30';   // '15' | '30' | 'all'
   let trendVisible = null; // Set<string> ('actual' + model ids)
   let trendChart = null;
+  let trendYMin = null;
+  let trendYMax = null;
+  let trendYMinInput = '';
+  let trendYMaxInput = '';
+  let trendYErr = '';
+
+  function resetTrendYAxis() {
+    trendYMin = null;
+    trendYMax = null;
+    trendYMinInput = '';
+    trendYMaxInput = '';
+    trendYErr = '';
+  }
   let diagQuery = '';
   let diagHorizon = 'all';
   let modelStockQuery = '';
@@ -725,6 +738,17 @@
             <button type="button" class="seg-btn ${trendVisible.size === 0 ? 'active' : ''}" data-preset="none">全數取消</button>
           </div>
         </div>
+        <div class="trend-ybar">
+          <span class="trend-lbl">Y 軸範圍</span>
+          <input type="number" step="any" id="trendYMin" class="y-inp" value="${esc(trendYMinInput)}" placeholder="自動" aria-label="Y 軸最小值">
+          <span class="y-sep">～</span>
+          <input type="number" step="any" id="trendYMax" class="y-inp" value="${esc(trendYMaxInput)}" placeholder="自動" aria-label="Y 軸最大值">
+          <button type="button" class="seg-btn" id="btnTrendYApply">套用</button>
+          <button type="button" class="seg-btn" id="btnTrendYFit">貼合目前曲線</button>
+          <button type="button" class="seg-btn" id="btnTrendYReset">自動重設</button>
+          ${(trendYMin != null || trendYMax != null) ? `<span class="y-tag">已鎖定：${trendYMin != null ? fmt(trendYMin, 0) : '自動'} ～ ${trendYMax != null ? fmt(trendYMax, 0) : '自動'}</span>` : ''}
+          ${trendYErr ? `<span class="y-err">${esc(trendYErr)}</span>` : ''}
+        </div>
         <div class="legend-bar" id="trendLegend">${chips}</div>
         <div class="chart-box">
           ${!hasChartLib
@@ -875,14 +899,18 @@
             ticks: {color: tickColor, maxRotation: 45, minRotation: 0, font: {size: 11}},
             grid: {color: gridColor}
           },
-          y: {
-            ticks: {
-              color: tickColor,
-              font: {size: 11},
-              callback: v => trendMode === 'index' ? Number(v).toLocaleString('en-US') : `${v > 0 ? '+' : ''}${Number(v).toLocaleString('en-US')}`
+          y: Object.assign(
+            {
+              ticks: {
+                color: tickColor,
+                font: {size: 11},
+                callback: v => trendMode === 'index' ? Number(v).toLocaleString('en-US') : `${v > 0 ? '+' : ''}${Number(v).toLocaleString('en-US')}`
+              },
+              grid: {color: gridColor}
             },
-            grid: {color: gridColor}
-          }
+            trendYMin != null ? {min: trendYMin} : {},
+            trendYMax != null ? {max: trendYMax} : {}
+          )
         }
       },
       plugins: [zeroLinePlugin]
@@ -891,11 +919,93 @@
 
   function bindTrendEvents() {
     document.querySelectorAll('[data-mode]').forEach(btn => {
-      btn.onclick = () => { trendMode = btn.dataset.mode; renderMain(); };
+      btn.onclick = () => {
+        if (btn.dataset.mode !== trendMode) {
+          resetTrendYAxis();
+          trendMode = btn.dataset.mode;
+        }
+        renderMain();
+      };
     });
     document.querySelectorAll('[data-range]').forEach(btn => {
       btn.onclick = () => { trendRange = btn.dataset.range; renderMain(); };
     });
+    const applyYAxis = () => {
+      const rawMin = ($('trendYMin')?.value ?? '').trim();
+      const rawMax = ($('trendYMax')?.value ?? '').trim();
+      trendYMinInput = rawMin;
+      trendYMaxInput = rawMax;
+      const vMin = rawMin === '' ? null : Number(rawMin);
+      const vMax = rawMax === '' ? null : Number(rawMax);
+      if ((vMin !== null && !Number.isFinite(vMin)) || (vMax !== null && !Number.isFinite(vMax))) {
+        trendYErr = '請輸入有效數字（或留空維持自動）';
+        renderMain();
+        return;
+      }
+      if (vMin !== null && vMax !== null && vMin >= vMax) {
+        trendYErr = '最小值須小於最大值（已維持先前範圍）';
+        renderMain();
+        return;
+      }
+      trendYMin = vMin;
+      trendYMax = vMax;
+      trendYErr = '';
+      renderMain();
+    };
+    const btnYApply = $('btnTrendYApply');
+    if (btnYApply) btnYApply.onclick = applyYAxis;
+    ['trendYMin', 'trendYMax'].forEach(id => {
+      const el = $(id);
+      if (el) {
+        el.onkeydown = e => {
+          if (e.key === 'Enter') { e.preventDefault(); applyYAxis(); }
+        };
+      }
+    });
+    const btnYFit = $('btnTrendYFit');
+    if (btnYFit) {
+      btnYFit.onclick = () => {
+        ensureTrendVisible();
+        const td = buildTrendData();
+        const vals = [];
+        if (trendVisible.has('actual')) {
+          const arr = trendMode === 'index' ? td.actualClose : td.actualChg;
+          arr.forEach(v => { if (v != null && Number.isFinite(v)) vals.push(v); });
+        }
+        (DATA.models || []).forEach(m => {
+          if (!trendVisible.has(m.id)) return;
+          const mp = td.modelRecs.get(m.id);
+          td.visibleDates.forEach(d => {
+            const rec = mp ? mp.get(d) : null;
+            const v = rec ? (trendMode === 'index' ? rec.predIndex : rec.predChg) : null;
+            if (v != null && Number.isFinite(v)) vals.push(v);
+          });
+        });
+        if (!vals.length) {
+          trendYErr = '目前無有效曲線資料可貼合';
+          renderMain();
+          return;
+        }
+        const lo = Math.min(...vals);
+        const hi = Math.max(...vals);
+        const pad = (hi - lo) > 0 ? (hi - lo) * 0.05 : Math.max(Math.abs(lo) * 0.05, trendMode === 'index' ? 100 : 50);
+        const fitMin = Math.floor(lo - pad);
+        const fitMax = Math.ceil(hi + pad);
+        trendYMin = fitMin;
+        trendYMax = fitMax > fitMin ? fitMax : fitMin + 1;
+        trendYMinInput = String(trendYMin);
+        trendYMaxInput = String(trendYMax);
+        trendYErr = '';
+        renderMain();
+      };
+    }
+    const btnYReset = $('btnTrendYReset');
+    if (btnYReset) {
+      btnYReset.onclick = () => {
+        resetTrendYAxis();
+        renderMain();
+      };
+    }
     document.querySelectorAll('[data-preset]').forEach(btn => {
       btn.onclick = () => {
         const p = btn.dataset.preset;
